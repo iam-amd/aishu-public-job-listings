@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:59:11.654Z",
+  "updatedAt": "2026-12-17T03:08:27.282Z",
   "jobs": [
     {
       "company": "Ram Technologies",
@@ -62,6 +62,21 @@
       "postedAt": null
     },
     {
+      "company": "JP IT STAFFING LLC",
+      "role": "Accounts Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level, part-time for three months",
+      "lo": 1000,
+      "hi": 2000,
+      "salaryNote": "",
+      "tags": "Tally|Accounts payable|Payroll|MS Office",
+      "duties": "Record transactions, organise invoices and help prepare salary sheets.",
+      "url": "https://broxer.com/internships/accounts-internship-part-time-remote-bewycb",
+      "postedAt": null
+    },
+    {
       "company": "Fin Maverick",
       "role": "Finance Dashboard and Business Intelligence Intern",
       "location": "Remote, India",
@@ -92,6 +107,21 @@
       "postedAt": null
     },
     {
+      "company": "Nexifly",
+      "role": "Finance Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Part-time, two months",
+      "lo": 5000,
+      "hi": 15000,
+      "salaryNote": "Monthly total includes ₹4,000–10,000 fixed and ₹1,000–5,000 incentives.",
+      "tags": "Excel|Invoice verification|Reconciliation|English",
+      "duties": "Check receipts and invoices and maintain spreadsheets for expenses and payments.",
+      "url": "https://broxer.com/internships/finance-internship-remote-part-time-05s3rh",
+      "postedAt": null
+    },
+    {
       "company": "Infinexa Learning Solutions",
       "role": "Finance Intern (part-time)",
       "location": "India",
@@ -105,6 +135,36 @@
       "duties": "Three-month remote internship, five days a week with flexible hours. Maintain records and assist with receivables.",
       "url": "https://broxer.com/internships/finance-internship-remote-part-time-manq74",
       "postedAt": null
+    },
+    {
+      "company": "Qubixo",
+      "role": "Finance Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level internship, three months",
+      "lo": 12000,
+      "hi": 24000,
+      "salaryNote": "₹10,000–20,000 fixed plus ₹2,000–4,000 incentives per month.",
+      "tags": "Tally|Excel|Budgeting|Forecasting",
+      "duties": "Support financial reporting, forecasts, research and audit preparation.",
+      "url": "https://broxer.com/internships/finance-internship-work-from-home-h6bv0t",
+      "postedAt": "2026-12-16"
+    },
+    {
+      "company": "Fin Maverick",
+      "role": "Financial Analyst Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Commerce graduates eligible",
+      "lo": 20000,
+      "hi": 25000,
+      "salaryNote": "",
+      "tags": "Excel|Ratio analysis|Financial modelling",
+      "duties": "Link financial statements, analyse variances and explain cash flow.",
+      "url": "https://broxer.com/internships/financial-analyst-intern-k9pffv",
+      "postedAt": "2026-12-09"
     },
     {
       "company": "Fin Maverick",
@@ -182,6 +242,21 @@
       "postedAt": "2026-10-12"
     },
     {
+      "company": "Flex",
+      "role": "Junior Financial Analyst – Cost Accounting Solutions",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Commerce fresher, 0–2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Cost accounting|Accruals|ERP|Month-end close",
+      "duties": "Track cost metrics and post accrual and reclassification journals during month-end close.",
+      "url": "https://flextronics.wd1.myworkdayjobs.com/Careers/job/India-Chennai/Junior-Financial-Analyst---Cost-Accounting-Solutions_WD235419",
+      "postedAt": "2026-12-09"
+    },
+    {
       "company": "Digenie",
       "role": "Account Assistant",
       "location": "Egmore, Chennai",
@@ -205,7 +280,7 @@
       "exp": "Freshers accepted",
       "lo": null,
       "hi": null,
-      "salaryNote": "Two postings for the same duties show ₹17,700 and ₹16,500/month.",
+      "salaryNote": "Two postings for the same duties show ₹17,700 and ₹16,500/month. Confirm stipend.",
       "tags": "Excel|Google Sheets|MIS reporting",
       "duties": "Remote, one to three months. Track expenses, validate data and prepare MIS reports.",
       "url": "https://freehire.me/jobs/account-mis-executive-intern-crossing-infotech-xoihjunv",
@@ -285,6 +360,21 @@
       "duties": "Work covers quickbooks or zoho books, excel, audit support.",
       "url": "https://getfirsthire.com/jobs/junior-accountant-habotconnect-d06f07de0028dc9d0208e353b74c89594dde1a925ba73ce591d4281b90dd9215",
       "postedAt": "2026-12-07"
+    },
+    {
+      "company": "Traverse International",
+      "role": "Junior Accountant",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–1 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Excel|Bookkeeping|Ledgers|Accounting software",
+      "duties": "Maintain financial records and assist with daily accounting and reporting.",
+      "url": "https://getfirsthire.com/jobs/junior-accountant-traverse-international-chennai-be2a8547a5351ccb51fe98c4b187ded29f00c0916932a73193a973ee778ce075",
+      "postedAt": "2026-12-03"
     },
     {
       "company": "Yaminee Electrical Projects",
@@ -432,7 +522,7 @@
       "hi": 10000,
       "salaryNote": "",
       "tags": "Tally|Excel|Bookkeeping",
-      "duties": "Two to six months, Monday to Saturday. Bookkeeping and invoice preparation alongside HR and office work. The description quotes ₹5,000–₹10,000; another pay field differs.",
+      "duties": "Two to six months, Monday to Saturday. Bookkeeping and invoice preparation alongside HR and office work. The description quotes ₹5,000–₹10,000; another pay field differs. Confirm the stipend and accounting duties.",
       "url": "https://in.indeed.com/viewjob?jk=ab4b15fbf893f72d",
       "postedAt": null
     },
@@ -602,6 +692,21 @@
       "postedAt": null
     },
     {
+      "company": "Maersk",
+      "role": "A2 Accounting Associate",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Accounting",
+      "mode": "Hybrid",
+      "exp": "Entry level",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Cost accounting|Budgeting|Accounts payable|Accounts receivable",
+      "duties": "Support transaction processing, cost and budget accounting, billing and invoicing.",
+      "url": "https://maersk.wd3.myworkdayjobs.com/en-US/maersk_careers/job/India-Chennai-600116/A2-Accounting-Associate_R206019",
+      "postedAt": "2026-12-09"
+    },
+    {
       "company": "Weaver and Tidwell India",
       "role": "Tax Associate (Fresher)",
       "location": "Tharamani",
@@ -612,7 +717,7 @@
       "hi": null,
       "salaryNote": null,
       "tags": "Tax documentation|Research",
-      "duties": "Support US tax preparation and client documentation.",
+      "duties": "Support US tax preparation and client documentation. This older listing needs an availability check.",
       "url": "https://recruiting2.ultipro.com/WEA1003WEAV/JobBoard/c4b626ed-a455-433e-9e34-c877b04aedb4/OpportunityDetail?opportunityId=7ad0d6ee-77e2-43bf-b72f-1863f53773bb",
       "postedAt": null
     },
@@ -657,7 +762,7 @@
       "hi": null,
       "salaryNote": "",
       "tags": "Excel|Invoice processing|Bookkeeping",
-      "duties": "Maintain accounts, process invoices and reconcile records. Public listing specifies remote India.",
+      "duties": "Maintain accounts, process invoices and reconcile records. Public listing specifies remote India. Confirm work arrangement with the recruiter, whose client description references Chandigarh.",
       "url": "https://secretremote.com/brandton-business-solutions-accounts-associate-92b78c07-640c-4417-ae0b-080b63307e23",
       "postedAt": "2026-12-04"
     },
@@ -670,7 +775,7 @@
       "exp": "Fresher / entry level",
       "lo": null,
       "hi": null,
-      "salaryNote": "₹1.2–1.4 lakh listed; pay period unspecified.",
+      "salaryNote": "₹1.2–1.4 lakh listed; confirm pay period.",
       "tags": "Excel|Invoicing|Payment tracking",
       "duties": "Work covers excel, invoicing, payment tracking.",
       "url": "https://wellfound.com/jobs/4571294-business-development-intern-clone-clone",
@@ -797,6 +902,51 @@
       "postedAt": null
     },
     {
+      "company": "Accenture",
+      "role": "Order to Cash Operations New Associate",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Any graduate, 0–1 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Accounts receivable|Cash application|Reconciliation",
+      "duties": "Apply customer receipts to invoices and reconcile unapplied cash.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678742_en",
+      "postedAt": null
+    },
+    {
+      "company": "Accenture",
+      "role": "Procure to Pay Operations New Associate",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Any graduate, 0–1 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Accounts payable|Procurement|Invoice processing",
+      "duties": "Support vendor invoice processing, purchasing controls and payment accuracy.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678783_en",
+      "postedAt": null
+    },
+    {
+      "company": "Accenture",
+      "role": "Procure to Pay Operations New Associate",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Any graduate, 0–1 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Accounts payable|Procurement|Invoice processing",
+      "duties": "Support vendor invoice processing, purchasing controls and payment accuracy.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678784_en",
+      "postedAt": null
+    },
+    {
       "company": "College Chalo",
       "role": "Accountant",
       "location": "Chennai",
@@ -910,7 +1060,7 @@
       "exp": "Fresher / entry level",
       "lo": null,
       "hi": null,
-      "salaryNote": "Description gives conflicting monthly ranges: ₹14,500–16,000 and ₹15,500–16,500.",
+      "salaryNote": "Description gives conflicting monthly ranges: ₹14,500–16,000 and ₹15,500–16,500. Confirm with employer.",
       "tags": "Tally|GST|Excel",
       "duties": "Work covers tally, gst, excel.",
       "url": "https://www.jobaaj.com/job/crossing-infotech-finance-and-accounts-intern-excel-tally-accounting-gst-remote-india-0-to-1-years-1914477",
@@ -987,7 +1137,7 @@
       "hi": 5000,
       "salaryNote": null,
       "tags": "Excel|Bookkeeping|Reconciliation",
-      "duties": "Three-month internship with possible performance-based conversion up to ₹20,000 per month.",
+      "duties": "Three-month internship with possible performance-based conversion up to ₹20,000 per month. Confirm availability with the employer.",
       "url": "https://www.jobaaj.com/job/siam-computing-accounting-intern-chennai-adyar-0-to-1-years-2216233",
       "postedAt": null
     },
@@ -1167,9 +1317,24 @@
       "hi": null,
       "salaryNote": "₹1.3–2.8 lakh/year advertised",
       "tags": "Tally|GST|TDS|Audit",
-      "duties": "Full-time office role. The posting lists Tally, finalisation of accounts, GST, TDS and income tax. It mentions a phone interview.",
+      "duties": "Full-time office role. The posting lists Tally, finalisation of accounts, GST, TDS and income tax. It mentions a phone interview. Confirm availability and the fresher salary before travelling.",
       "url": "https://www.placementindia.com/job-detail/audit-assistant-in-m-r-ravichandran-co-llp-at-chennai-1353371.htm",
       "postedAt": null
+    },
+    {
+      "company": "Randstad India (client undisclosed)",
+      "role": "Junior Accounts Payable Associate (contract)",
+      "location": "Remote, India",
+      "area": "Accounting",
+      "mode": "Remote in India",
+      "exp": "0–2 years, fresher pay specified",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹3 lakh annually for freshers. Experienced applicants up to one year ₹3.5–4 lakh annually.",
+      "tags": "Accounts payable|ERP|Excel pivots|Month-end close",
+      "duties": "Process vendor invoices, reconcile payables and support close and audit documentation.",
+      "url": "https://www.randstad.in/jobs/account-executive_chennai_a7e125b8-7803-4606-be3e-19d3cf6d85a1/",
+      "postedAt": "2026-11-03"
     },
     {
       "company": "Muralidharan & Co",
