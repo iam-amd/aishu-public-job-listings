@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:08:27.282Z",
+  "updatedAt": "2026-12-18T03:05:28.864Z",
   "jobs": [
     {
       "company": "Ram Technologies",
@@ -62,6 +62,21 @@
       "postedAt": null
     },
     {
+      "company": "Fin Maverick",
+      "role": "Accounting and Financial Reporting Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Recent B.Com/M.Com graduates eligible; six months full-time",
+      "lo": 25000,
+      "hi": 30000,
+      "salaryNote": "",
+      "tags": "Month-end close|Excel|Reconciliation|Ind AS",
+      "duties": "Prepare close schedules and working papers, reconcile accounts and help consolidate financial data.",
+      "url": "https://broxer.com/internships/accounting-and-financial-reporting-internship-remote-ty2hv2",
+      "postedAt": "2026-11-20"
+    },
+    {
       "company": "JP IT STAFFING LLC",
       "role": "Accounts Intern",
       "location": "Remote, India",
@@ -75,6 +90,21 @@
       "duties": "Record transactions, organise invoices and help prepare salary sheets.",
       "url": "https://broxer.com/internships/accounts-internship-part-time-remote-bewycb",
       "postedAt": null
+    },
+    {
+      "company": "Resolute AI Software Private Limited",
+      "role": "Accounts & Operations Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Six months, full-time; entry-level",
+      "lo": 5000,
+      "hi": 5000,
+      "salaryNote": "",
+      "tags": "Excel|Google Sheets|Invoice tracking|Operations",
+      "duties": "Maintain invoice and payment trackers alongside employee records, hiring coordination and administration.",
+      "url": "https://broxer.com/internships/accounts-operations-internship-remote-ctvhed",
+      "postedAt": "2026-11-23"
     },
     {
       "company": "Fin Maverick",
@@ -527,6 +557,21 @@
       "postedAt": null
     },
     {
+      "company": "Sara Infotech",
+      "role": "Junior Accounts & Finance Executive",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–3 years; commerce freshers eligible",
+      "lo": 25000,
+      "hi": 30000,
+      "salaryNote": "",
+      "tags": "Excel|Bookkeeping|AP/AR|Bank reconciliation|Billing",
+      "duties": "Maintain accounts, process invoices and payments, reconcile balances and help prepare monthly reports.",
+      "url": "https://in.indeed.com/viewjob?jk=afdd4eb41df81555",
+      "postedAt": null
+    },
+    {
       "company": "SP Tech Engineering",
       "role": "Junior Accountant",
       "location": "Chennai",
@@ -632,6 +677,21 @@
       "postedAt": null
     },
     {
+      "company": "Computer Community (CC Electronics OPC Pvt Ltd)",
+      "role": "Junior Accountant",
+      "location": "Nungambakkam, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "B.Com/BBA freshers eligible",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Tally|Excel|Invoicing|GST|Inventory",
+      "duties": "Enter purchases and sales invoices, track components and help reconcile GST records.",
+      "url": "https://in.linkedin.com/jobs/view/junior-accountant-at-computer-community-4497763527",
+      "postedAt": "2026-12-06"
+    },
+    {
       "company": "GOSIKA & CO",
       "role": "Junior Accountant",
       "location": "Chennai",
@@ -645,6 +705,21 @@
       "duties": "Work covers bookkeeping, tally, excel.",
       "url": "https://in.linkedin.com/jobs/view/junior-accountant-at-gosika-co-4474672522",
       "postedAt": null
+    },
+    {
+      "company": "Maxwell Centre for Industrial Training & Development",
+      "role": "Junior Accountant",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers or up to one year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Zoho Books|Excel|GST|Receivables",
+      "duties": "Bill for training programmes, track client receipts and trainer payments, and maintain GST and monthly reporting records.",
+      "url": "https://in.linkedin.com/jobs/view/junior-accountant-at-maxwell-centre-for-industrial-training-development-4500548767",
+      "postedAt": "2026-12-12"
     },
     {
       "company": "AJITH KUMAR & CO",
@@ -899,6 +974,21 @@
       "tags": "Invoice processing|Purchase orders|Vendor accounts",
       "duties": "Match invoices against purchasing and receiving records and resolve exceptions before payment.",
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678508_en",
+      "postedAt": null
+    },
+    {
+      "company": "Accenture",
+      "role": "Order to Cash Operations New Associate",
+      "location": "Chennai, Tamil Nadu",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Any graduate, 0–1 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Accounts receivable|Cash application|Ledger maintenance",
+      "duties": "Maintain receivables and match incoming payments to outstanding customer invoices.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678741_en",
       "postedAt": null
     },
     {
@@ -1319,6 +1409,21 @@
       "tags": "Tally|GST|TDS|Audit",
       "duties": "Full-time office role. The posting lists Tally, finalisation of accounts, GST, TDS and income tax. It mentions a phone interview. Confirm availability and the fresher salary before travelling.",
       "url": "https://www.placementindia.com/job-detail/audit-assistant-in-m-r-ravichandran-co-llp-at-chennai-1353371.htm",
+      "postedAt": null
+    },
+    {
+      "company": "KRK and Co LLP",
+      "role": "Tax Accountant",
+      "location": "Park Town, Chennai",
+      "area": "Tax",
+      "mode": "On-site",
+      "exp": "0–2 years; B.Com accepted",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹1–3 lakh per year advertised.",
+      "tags": "Tally|Excel|GST|TDS|Spoken Hindi",
+      "duties": "Maintain client books, prepare GST and TDS returns and support financial statement preparation.",
+      "url": "https://www.placementindia.com/job-detail/tax-accountant-in-krk-co-llp-at-chennai-central-railway-station-chennai-1322602.htm",
       "postedAt": null
     },
     {
