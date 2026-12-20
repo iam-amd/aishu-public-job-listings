@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:08:34.604Z",
+  "updatedAt": "2026-12-20T03:02:22.468Z",
   "jobs": [
     {
       "company": "Ram Technologies",
@@ -197,21 +197,6 @@
       "postedAt": "2026-12-09"
     },
     {
-      "company": "Fin Maverick",
-      "role": "Financial Planning & Analysis Intern",
-      "location": "Remote, India",
-      "area": "Internship",
-      "mode": "Remote in India",
-      "exp": "Freshers accepted",
-      "lo": 30000,
-      "hi": 35000,
-      "salaryNote": "",
-      "tags": "Excel modelling|Budget variance|Forecasting",
-      "duties": "Four-month internship. Work on budgets, forecasts and management reporting. Apply by 19 December for this posting.",
-      "url": "https://broxer.com/internships/financial-planning-analysis-fpa-internship-work-from-home-k0na0m",
-      "postedAt": "2026-11-19"
-    },
-    {
       "company": "HCLTech",
       "role": "Process Associate – Accounts Receivable",
       "location": "Chennai",
@@ -362,6 +347,21 @@
       "postedAt": "2026-12-09"
     },
     {
+      "company": "Synmac Consultants Tamil Nadu",
+      "role": "Accounts Executive – GST Filing, Bank Reconciliation and Invoicing",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers to 2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Training stipend varies; amount unspecified.",
+      "tags": "GST|Bank reconciliation|Invoicing",
+      "duties": "Support GST filing, bank reconciliations and invoicing under deadline-based targets.",
+      "url": "https://getfirsthire.com/jobs/accounts-executive-gst-filing-bank-reconciliation-and-invoicing-synmac-fbd0d77cc36d599f8f621b21c72d94f66b4188033febccbfd962d027d22d99a2",
+      "postedAt": "2026-12-19"
+    },
+    {
       "company": "Wishtree Consultants Pvt. Ltd.",
       "role": "Accounts Executive / Junior Accountant and finance tracks",
       "location": "Chennai",
@@ -375,6 +375,21 @@
       "duties": "One recruitment posting covers several finance and operations tracks. Accounting duties include invoices, taxes and reconciliations.",
       "url": "https://getfirsthire.com/jobs/accounts-executive-junior-accountant-finance-associate-mis-executive-business-089ecf78943f74660b8045af5fa46a864146375eb79b6758bd61749a99708e1f",
       "postedAt": "2026-12-12"
+    },
+    {
+      "company": "Synmac Consultants Tamil Nadu",
+      "role": "Compliance & Accounts Executive",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers to 2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Training stipend varies; amount unspecified.",
+      "tags": "Statutory compliance|Recordkeeping|Accounting",
+      "duties": "Assist with compliance and accounts work within assigned deadlines.",
+      "url": "https://getfirsthire.com/jobs/compliance-and-accounts-executive-synmac-consultants-tamil-nadu-chennai-67aae53f91995713de177df5853cc0169a16c153736347f2dd0a7bd18c03e174",
+      "postedAt": "2026-12-19"
     },
     {
       "company": "Crew Kraftorz",
@@ -422,6 +437,21 @@
       "postedAt": "2026-12-18"
     },
     {
+      "company": "Synmac Consultants Tamil Nadu",
+      "role": "Junior Accountant – Bookkeeping and Daily Operations",
+      "location": "Kodambakkam, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher trainee; 0–2 years listed",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Stipend during training; amount unspecified.",
+      "tags": "Bookkeeping|Daily accounting|Deadlines",
+      "duties": "Support day-to-day bookkeeping and work to individual deadlines.",
+      "url": "https://getfirsthire.com/jobs/junior-accountant-bookkeeping-and-daily-operations-synmac-consultants-tamil-c216005aba4bb3b7d153ac76a20c27eee6f16573750c1e22f487fcd3c09cd971",
+      "postedAt": "2026-12-19"
+    },
+    {
       "company": "HabotConnect",
       "role": "Junior Accountant",
       "location": "India",
@@ -465,6 +495,21 @@
       "duties": "Assist with monthly and quarterly closing reports and analysis.",
       "url": "https://getfirsthire.com/jobs/junior-accountant-yaminee-electrical-projects-chennai-43d4e316ab60500a09860b64c230da9cff8a27d1ea38e2174da6d28a58c6546b",
       "postedAt": "2026-12-15"
+    },
+    {
+      "company": "Synmac Consultants Tamil Nadu",
+      "role": "Junior Tax & Accounting Associate",
+      "location": "Chennai",
+      "area": "Tax",
+      "mode": "On-site",
+      "exp": "Freshers to 2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Training stipend varies; amount unspecified.",
+      "tags": "Tax filings|Accounting|Deadlines",
+      "duties": "Support accounting and tax filing work on a trainee intake.",
+      "url": "https://getfirsthire.com/jobs/junior-tax-and-accounting-associate-synmac-consultants-tamil-nadu-chennai-e557753f0e891ff342ebf58b15185091f6d8e4f938befccd23b3126005f46b51",
+      "postedAt": "2026-12-19"
     },
     {
       "company": "Talentgigs",
@@ -525,6 +570,21 @@
       "duties": "Support bookkeeping, compliance records, reconciliations and closing schedules during a six-month part-time internship.",
       "url": "https://hellointern.in/internship/detail/accounting-finance-opportunity-in-reliable-professionals-6077",
       "postedAt": "2026-09-21"
+    },
+    {
+      "company": "Evolvra",
+      "role": "Finance Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level; three months",
+      "lo": 10000,
+      "hi": 20000,
+      "salaryNote": "",
+      "tags": "Tally|Excel|Reconciliation|Financial reporting",
+      "duties": "Assist with accounting entries, check invoice support and update spreadsheets for reporting and budgeting.",
+      "url": "https://hopincareers.com/jobs/finance-internship-evolvra-37093",
+      "postedAt": null
     },
     {
       "company": "DECODRAMA",
@@ -614,6 +674,21 @@
       "tags": "Audit documentation|Excel|Tamil and English",
       "duties": "Assist with physical verification, document checks and reconciliations at client premises.",
       "url": "https://in.indeed.com/viewjob?jk=526a567d2e2ec976",
+      "postedAt": null
+    },
+    {
+      "company": "Desirous Global Consulting",
+      "role": "Audit Assistant / Accounts Trainee",
+      "location": "Chennai",
+      "area": "Audit",
+      "mode": "On-site",
+      "exp": "B.Com freshers eligible; recent batches preferred",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Annual pay field is inconsistent; reliable range unavailable.",
+      "tags": "Voucher verification|Excel|Ledger scrutiny|Audit documentation",
+      "duties": "Verify invoices and vouchers, maintain audit files and support internal and statutory audit work.",
+      "url": "https://in.indeed.com/viewjob?jk=a5c69d22a153f7cd",
       "postedAt": null
     },
     {
@@ -720,6 +795,21 @@
       "duties": "Full-time remote internship for one month. Applications close 20 December.",
       "url": "https://in.linkedin.com/jobs/view/account-mis-executive-intern-entry-level-freshers-welcome-at-medinex-workforce-4499703014",
       "postedAt": null
+    },
+    {
+      "company": "Gainex R and D Solutions Pvt Ltd",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers with accounting knowledge eligible",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Excel|Tally|Bank reconciliation|GST|TDS",
+      "duties": "Record purchases and receipts, reconcile bank balances, and assist with GST, TDS and monthly reports.",
+      "url": "https://in.linkedin.com/jobs/view/accountant-at-gainex-r-and-d-solutions-pvt-ltd-4503344232",
+      "postedAt": "2026-12-19"
     },
     {
       "company": "White House Business Solutions",
@@ -902,6 +992,21 @@
       "postedAt": "2026-12-09"
     },
     {
+      "company": "StuCred",
+      "role": "Accounts Payable Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Recent commerce graduates eligible; six months",
+      "lo": 12000,
+      "hi": 12000,
+      "salaryNote": "",
+      "tags": "Invoice processing|PO matching|Vendor reconciliation|Excel",
+      "duties": "Match vendor invoices to purchase orders, prepare payment runs and track vendor balances.",
+      "url": "https://myinternships.in/internships/stucred-accounts-payable-intern-chennai-0c61ef",
+      "postedAt": null
+    },
+    {
       "company": "Weaver and Tidwell India",
       "role": "Tax Associate (Fresher)",
       "location": "Tharamani",
@@ -930,6 +1035,36 @@
       "duties": "Work covers tally, excel, journal entries.",
       "url": "https://remoshift.com/job/accountant-fresher-wfh-ec3ca7be",
       "postedAt": "2026-11-26"
+    },
+    {
+      "company": "InvestSmart Advisors",
+      "role": "Mutual Fund Document Scrutiny Associate",
+      "location": "Remote, India",
+      "area": "Finance operations",
+      "mode": "Remote in India",
+      "exp": "Freshers eligible",
+      "lo": 17000,
+      "hi": 24000,
+      "salaryNote": "",
+      "tags": "KYC|Document verification|Compliance",
+      "duties": "Review forms and update records, escalating document discrepancies.",
+      "url": "https://rojgaarbharatgovt.com/job/mutual-fund-document-scrutiny-associate-126",
+      "postedAt": null
+    },
+    {
+      "company": "KhataOnline Consultants",
+      "role": "Tally Data Punching Operator",
+      "location": "Remote, India",
+      "area": "Finance operations",
+      "mode": "Remote in India",
+      "exp": "Freshers eligible",
+      "lo": 15000,
+      "hi": 21000,
+      "salaryNote": "",
+      "tags": "Tally|Purchase vouchers|Sales vouchers",
+      "duties": "Maintain accounting records and status sheets for voucher-entry work.",
+      "url": "https://rojgaarbharatgovt.com/job/tally-data-punching-operator-wfh-128",
+      "postedAt": null
     },
     {
       "company": "BrandTon Business Solutions (via Jobgether)",
@@ -1090,6 +1225,21 @@
       "exp": "0–1 year",
       "lo": null,
       "hi": null,
+      "salaryNote": "",
+      "tags": "Collections|Cash reconciliation|Remittances",
+      "duties": "Reconcile cash, trace missing remittances and document collections and refunds.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01677029_en",
+      "postedAt": null
+    },
+    {
+      "company": "Accenture",
+      "role": "Banking Operations New Associate",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
       "salaryNote": "Undisclosed",
       "tags": "Collections processing|Cash reconciliation|Remittances",
       "duties": "Work covers collections processing, cash reconciliation, remittances.",
@@ -1124,6 +1274,21 @@
       "tags": "Invoice processing|Purchase orders|Vendor accounts",
       "duties": "Match invoices against purchasing and receiving records and resolve exceptions before payment.",
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678508_en",
+      "postedAt": null
+    },
+    {
+      "company": "Accenture",
+      "role": "Order to Cash Operations New Associate",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "",
+      "tags": "Cash application|Receivables ledger|Reconciliation",
+      "duties": "Apply customer receipts, resolve unapplied cash and reconcile receivables balances.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678737_en",
       "postedAt": null
     },
     {
@@ -1215,6 +1380,21 @@
       "duties": "Support vendor invoice processing, purchasing controls and payment accuracy.",
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678784_en",
       "postedAt": null
+    },
+    {
+      "company": "Finari Services Private Limited",
+      "role": "Junior Finance Analyst Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Graduates eligible; two months",
+      "lo": 10000,
+      "hi": 12000,
+      "salaryNote": "",
+      "tags": "Excel|PowerPoint|Word|Financial analysis",
+      "duties": "Analyse, prepare and maintain finance training materials with Microsoft Office.",
+      "url": "https://www.collegesearch.in/internships/junior-finance-analyst-internship-in-chennai-at-finari-services-private-limited-3354924",
+      "postedAt": "2026-12-16"
     },
     {
       "company": "College Chalo",
