@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:02:22.468Z",
+  "updatedAt": "2026-12-21T03:08:54.288Z",
   "jobs": [
     {
       "company": "Ram Technologies",
@@ -310,7 +310,7 @@
       "exp": "Freshers accepted",
       "lo": null,
       "hi": null,
-      "salaryNote": "Two postings for the same duties show ₹17,700 and ₹16,500/month.",
+      "salaryNote": "Two postings for the same duties show ₹17,700 and ₹16,500/month. Confirm stipend.",
       "tags": "Excel|Google Sheets|MIS reporting",
       "duties": "Remote, one to three months. Track expenses, validate data and prepare MIS reports.",
       "url": "https://freehire.me/jobs/account-mis-executive-intern-crossing-infotech-xoihjunv",
@@ -405,6 +405,21 @@
       "duties": "Maintain payables and receivables, prepare invoices, reconcile bank transactions and support month-end close.",
       "url": "https://getfirsthire.com/jobs/finance-executive-crew-kraftorz-chennai-9d5b61a3c6bdae1d21bc75be42fb2b677a6a57abf3134fbba67136b9065c3a51",
       "postedAt": "2026-12-18"
+    },
+    {
+      "company": "Xander Continental LLP",
+      "role": "Financial Analyst Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Freshers eligible",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Up to ₹10,000 performance-based. Payment period unspecified.",
+      "tags": "Budgeting|Financial modelling|Variance analysis",
+      "duties": "Build financial models and analyse budget variances.",
+      "url": "https://getfirsthire.com/jobs/financial-analyst-internship-xander-continental-d06825d06b87d3d809fa9d52fe9de73d7e3e2e71f2e4e9c52e8b7bcb4096aa94",
+      "postedAt": "2026-12-17"
     },
     {
       "company": "Jobs4PanIndia",
@@ -557,19 +572,19 @@
       "postedAt": "2026-12-09"
     },
     {
-      "company": "Reliable Professionals",
-      "role": "Accounting & Finance Intern",
-      "location": "India, remote",
+      "company": "Winway Consultancy Services",
+      "role": "Accounting Intern",
+      "location": "India",
       "area": "Internship",
       "mode": "Remote in India",
-      "exp": "Entry-level commerce background",
-      "lo": 3000,
-      "hi": 4000,
-      "salaryNote": "",
-      "tags": "Tally|Excel|GST|TDS|Reconciliation",
-      "duties": "Support bookkeeping, compliance records, reconciliations and closing schedules during a six-month part-time internship.",
-      "url": "https://hellointern.in/internship/detail/accounting-finance-opportunity-in-reliable-professionals-6077",
-      "postedAt": "2026-09-21"
+      "exp": "Internship",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000/month as advertised by Hopin",
+      "tags": "Bank reconciliation|Tally|Excel|Financial statements",
+      "duties": "Record transactions, reconcile ledgers and assist with financial statements and tax workings.",
+      "url": "https://hopincareers.com/jobs/accounting-internship-winway-consultancy-services-38437",
+      "postedAt": null
     },
     {
       "company": "Evolvra",
@@ -584,6 +599,21 @@
       "tags": "Tally|Excel|Reconciliation|Financial reporting",
       "duties": "Assist with accounting entries, check invoice support and update spreadsheets for reporting and budgeting.",
       "url": "https://hopincareers.com/jobs/finance-internship-evolvra-37093",
+      "postedAt": null
+    },
+    {
+      "company": "Pipraiser",
+      "role": "Finance Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Recent graduates eligible",
+      "lo": 6000,
+      "hi": 15000,
+      "salaryNote": "₹6,000–15,000/month",
+      "tags": "Market research|Investment analysis|Financial modelling",
+      "duties": "Track market data and assist with models and trading strategy reviews.",
+      "url": "https://hopincareers.com/jobs/finance-internship-pipraiser-37852",
       "postedAt": null
     },
     {
@@ -702,7 +732,7 @@
       "hi": 10000,
       "salaryNote": "",
       "tags": "Tally|Excel|Bookkeeping",
-      "duties": "Two to six months, Monday to Saturday. Bookkeeping and invoice preparation alongside HR and office work. The description quotes ₹5,000–₹10,000; another pay field differs.",
+      "duties": "Two to six months, Monday to Saturday. Bookkeeping and invoice preparation alongside HR and office work. The description quotes ₹5,000–₹10,000; another pay field differs. Confirm the stipend and accounting duties.",
       "url": "https://in.indeed.com/viewjob?jk=ab4b15fbf893f72d",
       "postedAt": null
     },
@@ -747,7 +777,7 @@
       "hi": 25000,
       "salaryNote": null,
       "tags": "Bookkeeping|Tally|Zoho Books",
-      "duties": "Support client bookkeeping and tax filing records in a CA firm.",
+      "duties": "Support client bookkeeping and tax filing records in a CA firm. The range partly overlaps the ₹20,000 target.",
       "url": "https://in.indeed.com/viewjob?jk=c575424ce2c0d23b",
       "postedAt": null
     },
@@ -779,21 +809,6 @@
       "tags": "Excel|Audit documentation|GST|Tamil and English",
       "duties": "Support senior staff on client audit, tax and compliance assignments.",
       "url": "https://in.indeed.com/viewjob?jk=fbd2d0694609ca77",
-      "postedAt": null
-    },
-    {
-      "company": "MediNex Workforce",
-      "role": "Account / MIS Executive Intern",
-      "location": "India",
-      "area": "Internship",
-      "mode": "Remote in India",
-      "exp": "Freshers accepted",
-      "lo": 16500,
-      "hi": 16500,
-      "salaryNote": "",
-      "tags": "Excel|MIS reporting|Data validation",
-      "duties": "Full-time remote internship for one month. Applications close 20 December.",
-      "url": "https://in.linkedin.com/jobs/view/account-mis-executive-intern-entry-level-freshers-welcome-at-medinex-workforce-4499703014",
       "postedAt": null
     },
     {
@@ -977,6 +992,21 @@
       "postedAt": null
     },
     {
+      "company": "Vakilsearch (Zolvit), advertised on InternshipsHub",
+      "role": "Compliance & Accounting Intern",
+      "location": "Chennai, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Freshers eligible",
+      "lo": 8000,
+      "hi": 14000,
+      "salaryNote": "₹8,000–14,000/month",
+      "tags": "GST|TDS|Zoho Books|Compliance records",
+      "duties": "Assist with GST verification, TDS challans and compliance records.",
+      "url": "https://internshipshub.in/internships/zoho-books-gst-tds-sme-compliance-2027",
+      "postedAt": "2026-12-20"
+    },
+    {
       "company": "Maersk",
       "role": "A2 Accounting Associate",
       "location": "Chennai, Tamil Nadu",
@@ -990,6 +1020,21 @@
       "duties": "Support transaction processing, cost and budget accounting, billing and invoicing.",
       "url": "https://maersk.wd3.myworkdayjobs.com/en-US/maersk_careers/job/India-Chennai-600116/A2-Accounting-Associate_R206019",
       "postedAt": "2026-12-09"
+    },
+    {
+      "company": "MetroHires (confidential client)",
+      "role": "Finance Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 year",
+      "lo": 10000,
+      "hi": 15000,
+      "salaryNote": "₹10,000–15,000/month",
+      "tags": "Financial statements|Excel|Financial analysis",
+      "duties": "Assist with statements, data analysis and finance process documentation.",
+      "url": "https://metrohires.com/jobs/finance-intern-chennai",
+      "postedAt": null
     },
     {
       "company": "StuCred",
@@ -1017,7 +1062,7 @@
       "hi": null,
       "salaryNote": null,
       "tags": "Tax documentation|Research",
-      "duties": "Support US tax preparation and client documentation.",
+      "duties": "Support US tax preparation and client documentation. This older listing needs an availability check.",
       "url": "https://recruiting2.ultipro.com/WEA1003WEAV/JobBoard/c4b626ed-a455-433e-9e34-c877b04aedb4/OpportunityDetail?opportunityId=7ad0d6ee-77e2-43bf-b72f-1863f53773bb",
       "postedAt": null
     },
@@ -1077,7 +1122,7 @@
       "hi": null,
       "salaryNote": "",
       "tags": "Excel|Invoice processing|Bookkeeping",
-      "duties": "Maintain accounts, process invoices and reconcile records. Public listing specifies remote India. The client description also references Chandigarh.",
+      "duties": "Maintain accounts, process invoices and reconcile records. Public listing specifies remote India. Confirm work arrangement with the recruiter, whose client description references Chandigarh.",
       "url": "https://secretremote.com/brandton-business-solutions-accounts-associate-92b78c07-640c-4417-ae0b-080b63307e23",
       "postedAt": "2026-12-04"
     },
@@ -1135,7 +1180,7 @@
       "exp": "Fresher / entry level",
       "lo": null,
       "hi": null,
-      "salaryNote": "₹1.2–1.4 lakh listed; pay period unspecified.",
+      "salaryNote": "₹1.2–1.4 lakh listed; confirm pay period.",
       "tags": "Excel|Invoicing|Payment tracking",
       "duties": "Work covers excel, invoicing, payment tracking.",
       "url": "https://wellfound.com/jobs/4571294-business-development-intern-clone-clone",
@@ -1182,7 +1227,7 @@
       "hi": null,
       "salaryNote": null,
       "tags": "Reconciliation|Journal entries",
-      "duties": "Work on journal posting and cash, bank and intercompany reconciliation. Rotational office shifts may apply.",
+      "duties": "Work on journal posting and cash, bank and intercompany reconciliation. Rotational office shifts may apply. Ask for the office location and salary.",
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01675039_en",
       "postedAt": null
     },
@@ -1437,7 +1482,7 @@
       "hi": 35000,
       "salaryNote": "",
       "tags": "Excel|GST|Vendor reconciliation",
-      "duties": "Six months full-time. Reconcile vendor and bank accounts and prepare GST/TDS workings for the CA.",
+      "duties": "Six months full-time. Reconcile vendor and bank accounts and prepare GST/TDS workings for the CA. Separate India-wide vacancy from the Chennai-resident opening.",
       "url": "https://www.insiderone.in/jobs/accounting-intern-at-insiderone-ai-remote-f6ac0d5b-da01-4a82-b59c-8e09bf40c2e8",
       "postedAt": null
     },
@@ -1540,7 +1585,7 @@
       "exp": "Fresher / entry level",
       "lo": null,
       "hi": null,
-      "salaryNote": "Description gives conflicting monthly ranges: ₹14,500–16,000 and ₹15,500–16,500.",
+      "salaryNote": "Description gives conflicting monthly ranges: ₹14,500–16,000 and ₹15,500–16,500. Confirm with employer.",
       "tags": "Tally|GST|Excel",
       "duties": "Work covers tally, gst, excel.",
       "url": "https://www.jobaaj.com/job/crossing-infotech-finance-and-accounts-intern-excel-tally-accounting-gst-remote-india-0-to-1-years-1914477",
@@ -1617,7 +1662,7 @@
       "hi": 5000,
       "salaryNote": null,
       "tags": "Excel|Bookkeeping|Reconciliation",
-      "duties": "Three-month internship with possible performance-based conversion up to ₹20,000 per month.",
+      "duties": "Three-month internship with possible performance-based conversion up to ₹20,000 per month. Confirm availability with the employer.",
       "url": "https://www.jobaaj.com/job/siam-computing-accounting-intern-chennai-adyar-0-to-1-years-2216233",
       "postedAt": null
     },
@@ -1652,6 +1697,36 @@
       "postedAt": null
     },
     {
+      "company": "Tandem Accounting Services",
+      "role": "Associate Accountant",
+      "location": "T Nagar, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Invoice verification|Vendor reconciliation|TDS",
+      "duties": "Verify vendor invoices against purchase orders and maintain payment records.",
+      "url": "https://www.jobaaj.com/job/tandem-accounting-services-associate-accountant-chennai-t-nagar-0-to-1-years-2082318",
+      "postedAt": null
+    },
+    {
+      "company": "Trigent Software",
+      "role": "Procure to Pay",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Invoice processing|Three-way matching|GR/IR reconciliation",
+      "duties": "Resolve blocked invoices, reconcile vendor statements and support payment runs.",
+      "url": "https://www.jobaaj.com/job/trigent-software-procure-to-pay-chennai-0-to-1-years-2061041",
+      "postedAt": null
+    },
+    {
       "company": "Adnaa Build Tech",
       "role": "Accounts Assistant",
       "location": "Velachery, Chennai",
@@ -1680,6 +1755,21 @@
       "duties": "Maintain records, reconcile balances and support preparation of financial statements. Six days on site.",
       "url": "https://www.jobhai.com/accountant-accounts-assistant-job-in-manappuram-finance-limited-nanganallur-chennai-0-to-0-years-1791967027-8527782-jid",
       "postedAt": null
+    },
+    {
+      "company": "Maersk Line India",
+      "role": "Analyst – Cost Control and Accounts Payable",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "Unspecified",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Cost accounting|Accounts payable|Variance analysis",
+      "duties": "Support cost and budget accounting, invoicing and transaction processing.",
+      "url": "https://www.jobhai.com/accountant-accounts-payable-and-cost-control-analyst-job-in-maersk-line-india-private-limited-vandalur-kelambakkam-road-chennai-0-to-1-years-1794145104-8657237-jid",
+      "postedAt": "2026-11-06"
     },
     {
       "company": "Glbal Tax Consultant",
@@ -1827,7 +1917,7 @@
       "hi": null,
       "salaryNote": "₹1.3–2.8 lakh/year advertised",
       "tags": "Tally|GST|TDS|Audit",
-      "duties": "Full-time office role. The posting lists Tally, finalisation of accounts, GST, TDS and income tax. It mentions a phone interview.",
+      "duties": "Full-time office role. The posting lists Tally, finalisation of accounts, GST, TDS and income tax. It mentions a phone interview. Confirm availability and the fresher salary before travelling.",
       "url": "https://www.placementindia.com/job-detail/audit-assistant-in-m-r-ravichandran-co-llp-at-chennai-1353371.htm",
       "postedAt": null
     },
@@ -1904,6 +1994,21 @@
       "tags": "Excel|Vendor bills|Bank coordination",
       "duties": "Maintain payment trackers, check vendor bills and support bank and KYC tasks.",
       "url": "https://www.shine.com/jobs/finance-operation-executive/testpress-tech-labs-llp/19935193",
+      "postedAt": null
+    },
+    {
+      "company": "Cognizant",
+      "role": "Jr. Executive – Accounts Payable",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "Unspecified",
+      "exp": "0–4 years on Shine",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "AP accruals|Vendor reconciliation|GST|Month-end close",
+      "duties": "Prepare accruals, journal entries, audit schedules and GST workings.",
+      "url": "https://www.shine.com/jobs/jr-executive-accounts-payable/cognizant/20075089",
       "postedAt": null
     },
     {
