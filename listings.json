@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:08:54.288Z",
+  "updatedAt": "2026-12-22T02:59:58.320Z",
   "jobs": [
     {
       "company": "Ram Technologies",
@@ -62,6 +62,21 @@
       "postedAt": null
     },
     {
+      "company": "Associated Trading Company TN",
+      "role": "Accounts Executive",
+      "location": "Porur, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Any experience",
+      "lo": 14000,
+      "hi": 20000,
+      "salaryNote": "₹14,000–20,000 per month",
+      "tags": "GST invoicing|Cash book|Tally|Stock register",
+      "duties": "Maintain sales billing, purchase entries and cash book; support stock records, packing and dispatch.",
+      "url": "https://apna.co/job/chennai/accounts-executive-208604703",
+      "postedAt": null
+    },
+    {
       "company": "Fin Maverick",
       "role": "Accounting and Financial Reporting Intern",
       "location": "Remote, India",
@@ -75,6 +90,21 @@
       "duties": "Prepare close schedules and working papers, reconcile accounts and help consolidate financial data.",
       "url": "https://broxer.com/internships/accounting-and-financial-reporting-internship-remote-ty2hv2",
       "postedAt": "2026-11-20"
+    },
+    {
+      "company": "Artklim",
+      "role": "Accounting & Bookkeeping Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level internship",
+      "lo": 5000,
+      "hi": 6000,
+      "salaryNote": "₹5,000–6,000 per month",
+      "tags": "Bookkeeping|Bank reconciliation|Spreadsheets",
+      "duties": "Maintain sales, purchase and expense records and reconcile accounts in a three-month part-time internship.",
+      "url": "https://broxer.com/internships/accounting-bookkeeping-internship-remote-part-time-tjh227",
+      "postedAt": "2026-11-27"
     },
     {
       "company": "JP IT STAFFING LLC",
@@ -239,6 +269,21 @@
       "tags": "AP and AR|Reporting|ERP",
       "duties": "Validate invoices, reconcile balances and support billing and month-end close.",
       "url": "https://careers.hcltech.com/job/Process-Associate/190306-en_US/",
+      "postedAt": null
+    },
+    {
+      "company": "HCLTech",
+      "role": "Process Associate – OTC Invoicing",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Billing validation|Invoice processing|Excel",
+      "duties": "Check billing data, issue invoices, track unbilled transactions and prepare month-end reports.",
+      "url": "https://careers.hcltech.com/job/Process-Associate/204851-en_US/",
       "postedAt": null
     },
     {
@@ -542,6 +587,36 @@
       "postedAt": "2026-12-18"
     },
     {
+      "company": "Sundaram Home Finance",
+      "role": "Trainee Accounts – CO",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers to 1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Financial statements|Financial analysis|Accounting records",
+      "duties": "Maintain financial records, review statements and analyse trends.",
+      "url": "https://getfirsthire.com/jobs/trainee-accounts-co-sundaram-home-finance-chennai-133c674894e724606691c0ae09632a5e57f3f60797f4521b7b959689beb8a567",
+      "postedAt": "2026-12-02"
+    },
+    {
+      "company": "Hexaware Technologies",
+      "role": "Banking Operations Trainee – Non-Voice",
+      "location": "Thoraipakkam, Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Freshers",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹1–2.25 lakh/year, listed on FirstHire",
+      "tags": "Accounting|Excel|Communication",
+      "duties": "Support banking operations in a non-voice process. Walk-in 22–24 December 2026, 11 am–1 pm at Chennai One IT SEZ.",
+      "url": "https://getfirsthire.com/jobs/walk-in-drive-freshers-non-mba-graduates-only-hexaware-technologies-chennai-88dcbff5e33789e27bcbdc337f6beb58d887ed84706b481009e58da4f1a58c6b",
+      "postedAt": "2026-12-21"
+    },
+    {
       "company": "GoGoX",
       "role": "Finance Executive",
       "location": "Chennai",
@@ -632,6 +707,21 @@
       "postedAt": null
     },
     {
+      "company": "AMSOL IT Pvt. Ltd.",
+      "role": "Accounts & Finance Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "Freshers",
+      "lo": 5000,
+      "hi": 5000,
+      "salaryNote": "Internship stipend ₹5,000/month. Listing header also displays ₹15,000–20,000.",
+      "tags": "Bank reconciliation|Cash flow|GST|Excel",
+      "duties": "Support accounts, working-capital calculations, financial statements and compliance records.",
+      "url": "https://in.indeed.com/m/viewjob?jk=51247c3a855b5a85",
+      "postedAt": null
+    },
+    {
       "company": "Lawrence and Co",
       "role": "Audit/Accounts Assistant",
       "location": "Chennai",
@@ -674,6 +764,21 @@
       "tags": "Bookkeeping|Invoices|Bank reconciliation",
       "duties": "Process invoices, track expenses and reconcile bank statements.",
       "url": "https://in.indeed.com/viewjob?jk=3febee5ff47c2d0b",
+      "postedAt": null
+    },
+    {
+      "company": "Acropolis Analytics",
+      "role": "Accounts Executive Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 year",
+      "lo": 2500,
+      "hi": null,
+      "salaryNote": "From ₹2,500 per month",
+      "tags": "Receivables|Accounts payable|Excel",
+      "duties": "Track invoices and collections and support GST documentation and bookkeeping.",
+      "url": "https://in.indeed.com/viewjob?jk=47955842ff15342c",
       "postedAt": null
     },
     {
@@ -992,6 +1097,36 @@
       "postedAt": null
     },
     {
+      "company": "Zoho Finance Partner Network (portal listing)",
+      "role": "Excel & MIS Reporting Intern",
+      "location": "Chennai, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Freshers",
+      "lo": 6000,
+      "hi": 10000,
+      "salaryNote": "₹6,000–10,000 per month",
+      "tags": "Excel reporting|MIS|Power Query|Pivot tables",
+      "duties": "Prepare sales and inventory trackers and weekly MIS dashboards over two to four weeks.",
+      "url": "https://internshipshub.in/internships/advanced-excel-mis-reporting-micro-sprint-2027",
+      "postedAt": "2026-12-20"
+    },
+    {
+      "company": "Clear (ClearTax), advertised on InternshipsHub",
+      "role": "Tally Prime, GST Filing & Bookkeeping Intern",
+      "location": "India (Bengaluru team)",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Freshers",
+      "lo": 6500,
+      "hi": 11000,
+      "salaryNote": "₹6,500–11,000 per month",
+      "tags": "GST reconciliation|Tally Prime|Voucher entry",
+      "duties": "Support tax reconciliation, voucher entry and ledger review in a part-time micro-internship.",
+      "url": "https://internshipshub.in/internships/tally-prime-gst-bookkeeping-micro-sprint-2027",
+      "postedAt": "2026-12-20"
+    },
+    {
       "company": "Vakilsearch (Zolvit), advertised on InternshipsHub",
       "role": "Compliance & Accounting Intern",
       "location": "Chennai, India",
@@ -1005,6 +1140,36 @@
       "duties": "Assist with GST verification, TDS challans and compliance records.",
       "url": "https://internshipshub.in/internships/zoho-books-gst-tds-sme-compliance-2027",
       "postedAt": "2026-12-20"
+    },
+    {
+      "company": "India Traders",
+      "role": "Accountant / Accounts Executive",
+      "location": "Triplicane, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher",
+      "lo": 15000,
+      "hi": 21000,
+      "salaryNote": "Description ₹15,000–21,000/month; header ₹1.8–2.4 lakh/year.",
+      "tags": "Billing|GST|Tally",
+      "duties": "Prepare bills and invoices and maintain balance sheet records.",
+      "url": "https://jeevikaindia.com/jobs.php?job=JEV261109FA3BA3DE",
+      "postedAt": null
+    },
+    {
+      "company": "A Senthil Kumar Associates",
+      "role": "Audit Assistant",
+      "location": "Anna Nagar West, Chennai",
+      "area": "Audit",
+      "mode": "On-site",
+      "exp": "Fresher",
+      "lo": 12000,
+      "hi": 15000,
+      "salaryNote": "₹12,000–15,000 per month",
+      "tags": "Audit testing|Bookkeeping",
+      "duties": "Assist with audit evidence, process checks and reporting.",
+      "url": "https://jeevikaindia.com/jobs.php?job=JEV2611E3CDB1DCD3",
+      "postedAt": null
     },
     {
       "company": "Maersk",
@@ -1023,6 +1188,36 @@
     },
     {
       "company": "MetroHires (confidential client)",
+      "role": "Accounting Trainee (contract)",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": 20000,
+      "hi": 30000,
+      "salaryNote": "₹20,000–30,000 per month",
+      "tags": "Bookkeeping|Invoice processing|Reporting",
+      "duties": "Record invoices and payments and assist with financial reports.",
+      "url": "https://metrohires.com/jobs/accounting-trainee-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "MetroHires (confidential client)",
+      "role": "Entry-Level Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "Hybrid",
+      "exp": "0–2 years",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Reconciliation|Financial statements|Accounting software",
+      "duties": "Maintain invoice and receipt records, reconcile balances and support monthly reporting and audits.",
+      "url": "https://metrohires.com/jobs/entry-level-accountant-chennai-2",
+      "postedAt": null
+    },
+    {
+      "company": "MetroHires (confidential client)",
       "role": "Finance Intern",
       "location": "Chennai",
       "area": "Internship",
@@ -1034,6 +1229,21 @@
       "tags": "Financial statements|Excel|Financial analysis",
       "duties": "Assist with statements, data analysis and finance process documentation.",
       "url": "https://metrohires.com/jobs/finance-intern-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "MetroHires (confidential client)",
+      "role": "Junior Accounts Executive",
+      "location": "Guindy, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–2 years",
+      "lo": 25000,
+      "hi": 40000,
+      "salaryNote": "₹25,000–40,000 per month",
+      "tags": "Invoice processing|Month-end close|Excel",
+      "duties": "Process invoices, reconcile accounts and support month-end close.",
+      "url": "https://metrohires.com/jobs/junior-accounts-executive-chennai",
       "postedAt": null
     },
     {
@@ -1125,6 +1335,21 @@
       "duties": "Maintain accounts, process invoices and reconcile records. Public listing specifies remote India. Confirm work arrangement with the recruiter, whose client description references Chandigarh.",
       "url": "https://secretremote.com/brandton-business-solutions-accounts-associate-92b78c07-640c-4417-ae0b-080b63307e23",
       "postedAt": "2026-12-04"
+    },
+    {
+      "company": "EvoNexis",
+      "role": "Finance Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level internship",
+      "lo": 10000,
+      "hi": 19000,
+      "salaryNote": "₹10,000–19,000 per month",
+      "tags": "Budgeting|Month-end close|Excel|Tally",
+      "duties": "Assist with forecasts, financial reports and month-end close over three months.",
+      "url": "https://trybotics.com/internship/work-from-home-finance-internship-at-evonexis1797834192",
+      "postedAt": "2026-12-21"
     },
     {
       "company": "Edify Equity",
@@ -1622,6 +1847,21 @@
       "postedAt": null
     },
     {
+      "company": "Futurescape",
+      "role": "Accounts Executive",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "GST reconciliation|TDS|Tally|Excel",
+      "duties": "Maintain Tally records and prepare tax reconciliations, month-end entries and MIS reports.",
+      "url": "https://www.jobaaj.com/job/futurescape-accounts-executive-chennai-0-to-2-years-2233841",
+      "postedAt": "2026-12-04"
+    },
+    {
       "company": "Gad-a-get Computers",
       "role": "Accounts, Admin & Front Office Executive",
       "location": "Chennai",
@@ -1862,6 +2102,21 @@
       "postedAt": null
     },
     {
+      "company": "A. Kuppuswamy Chetty & Co",
+      "role": "Accountant",
+      "location": "Sowcarpet, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹1.3–1.8 lakh/year",
+      "tags": "Bank reconciliation|Cash handling|GST|Tally",
+      "duties": "Maintain bank and cash accounts, balance sheet records and GST workings.",
+      "url": "https://www.placementindia.com/job-detail/accountant-in-a-kuppuswamy-chetty-co-at-sowcarpet-chennai-1338584.htm",
+      "postedAt": null
+    },
+    {
       "company": "S Seetharaman and Associates",
       "role": "Accountant",
       "location": "Kodambakkam, Chennai",
@@ -1889,6 +2144,21 @@
       "tags": "Tally|Excel|Inventory|GST|Three-way matching",
       "duties": "Match purchase documents and reconcile inventory and vendor accounts.",
       "url": "https://www.placementindia.com/job-detail/accounts-assistant-in-r-r-co-at-adyar-chennai-1416087.htm",
+      "postedAt": null
+    },
+    {
+      "company": "KPR Associates",
+      "role": "Accounts Associate",
+      "location": "T Nagar, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–3 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹1.3–1.8 lakh/year",
+      "tags": "Accounting fundamentals|GST|Income tax|Communication",
+      "duties": "Assist with accounting work at an audit firm and receive training in tax and GST.",
+      "url": "https://www.placementindia.com/job-detail/accounts-associate-jobs-in-t-nagar-chennai-for-kpr-associates-1166490.htm",
       "postedAt": null
     },
     {
@@ -2072,6 +2342,21 @@
       "postedAt": null
     },
     {
+      "company": "A K M C & Associates, Chartered Accountants",
+      "role": "Account Assistant",
+      "location": "Adyar, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher",
+      "lo": 12000,
+      "hi": 12000,
+      "salaryNote": "₹12,000 per month",
+      "tags": "Bookkeeping|GST|Tally",
+      "duties": "Assist with bookkeeping and tax accounting at a chartered accountancy firm.",
+      "url": "https://www.workindia.in/jobs/account_assistant-adayar-chennai-11640240/",
+      "postedAt": "2026-11-16"
+    },
+    {
       "company": "Xceedo Enterprises",
       "role": "Account Assistant",
       "location": "Arumbakkam, Chennai",
@@ -2100,6 +2385,21 @@
       "duties": "Support audit, tax and accounts finalisation.",
       "url": "https://www.workindia.in/jobs/accounts_audit_assistant-mogappair_east-chennai-11379153/",
       "postedAt": "2026-10-30"
+    },
+    {
+      "company": "Khaas Design & Engineering Pvt Ltd",
+      "role": "Accountant / Accounts Executive",
+      "location": "Guindy, Chennai",
+      "area": "Accounting",
+      "mode": "Remote in India",
+      "exp": "Fresher",
+      "lo": 15000,
+      "hi": 15000,
+      "salaryNote": "₹15,000 per month",
+      "tags": "GST|TDS|Tally",
+      "duties": "Support accounting and taxation work using Tally.",
+      "url": "https://www.workindia.in/jobs/work_from_home_accountant_accounts_executive-guindy-chennai-11715187/",
+      "postedAt": "2026-10-31"
     }
   ]
 }
