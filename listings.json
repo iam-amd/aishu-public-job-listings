@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-22T02:59:58.320Z",
+  "updatedAt": "2026-12-23T03:04:47.183Z",
   "jobs": [
+    {
+      "company": "M.Sunndararajan-Auditor",
+      "role": "Account Executive (Accounting)",
+      "location": "Saidapet, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers eligible",
+      "lo": 9000,
+      "hi": 12000,
+      "salaryNote": "₹9,000–12,000/month",
+      "tags": "Tally|GST|Income tax",
+      "duties": "Assist an audit practice with accounting and learn GST and income tax work. Walk-in 23–31 December 2026, except Sunday, 10 am–4 pm.",
+      "url": "https://apna-seo.production.infra.apna.co/job/chennai-region/account-executive-accounting-69224008",
+      "postedAt": null
+    },
     {
       "company": "Ram Technologies",
       "role": "Junior Account Assistant",
@@ -14,21 +29,6 @@
       "tags": "Tally|GST|Bookkeeping",
       "duties": "Maintain accounts and support Tally users and GST updates. Applications close 27 December.",
       "url": "https://apna-seo.production.infra.apna.co/job/chennai/junior-account-assistant-484162214",
-      "postedAt": null
-    },
-    {
-      "company": "Greenheap Enterprises",
-      "role": "Accountant",
-      "location": "KK Nagar",
-      "area": "Accounting",
-      "mode": "Unspecified",
-      "exp": "Any experience",
-      "lo": 22000,
-      "hi": 25000,
-      "salaryNote": null,
-      "tags": "Accounting|Communication",
-      "duties": "Graduate day-shift role with fixed advertised pay. The listing requires good English and fluency in spoken Tamil and Hindi.",
-      "url": "https://apna.co/job/chennai/accountant-902302331",
       "postedAt": null
     },
     {
@@ -228,6 +228,21 @@
     },
     {
       "company": "HCLTech",
+      "role": "Process Associate – Voice (billing and customer operations)",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Freshers to 2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Billing|Cash application|Customer communication",
+      "duties": "Process customer transactions, maintain account records and support billing, disputes, collections or customer service according to team assignment.",
+      "url": "https://careers.hcltech.com/job/Process-Associate-Voice/201188-en_US",
+      "postedAt": null
+    },
+    {
+      "company": "HCLTech",
       "role": "Process Associate – Accounts Receivable",
       "location": "Chennai",
       "area": "Finance operations",
@@ -287,6 +302,21 @@
       "postedAt": null
     },
     {
+      "company": "HCLTech",
+      "role": "Process Associate – Customer Disputes (Order to Cash)",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Order to cash|Dispute resolution|Excel|Status reporting",
+      "duties": "Validate customer disputes, track supporting documents, follow up on unresolved items and prepare status reports.",
+      "url": "https://careers.hcltech.com/job/Process-Associate/206523-en_US/",
+      "postedAt": null
+    },
+    {
       "company": "Hibiz Solutions",
       "role": "AP/AR & Data Entry Specialist",
       "location": "Chennai",
@@ -300,6 +330,21 @@
       "duties": "Work covers excel, cash application, invoice matching.",
       "url": "https://cutshort.io/job/AP-AR-Data-Entry-Specialist-Chennai-Hibiz-Solutions-TJsKHfdm",
       "postedAt": "2026-10-12"
+    },
+    {
+      "company": "Cynosure Corporate Solutions (recruiter)",
+      "role": "Accounts Executive – Freshers",
+      "location": "Alapakkam / Porur, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers",
+      "lo": 15000,
+      "hi": 20000,
+      "salaryNote": "₹15,000–20,000/month",
+      "tags": "Purchase and sales entries|Inventory reconciliation|Excel",
+      "duties": "Record purchases and sales, assist with invoice checks and reconcile stock movements.",
+      "url": "https://cynosurejobs.zohorecruit.in/jobs/Careers/23102000349041069",
+      "postedAt": "2026-12-21"
     },
     {
       "company": "Equiniti",
@@ -690,6 +735,21 @@
       "duties": "Track market data and assist with models and trading strategy reviews.",
       "url": "https://hopincareers.com/jobs/finance-internship-pipraiser-37852",
       "postedAt": null
+    },
+    {
+      "company": "Standard Chartered Bank India (portal listing)",
+      "role": "Wealth Management & Private Banking Trainee",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Unspecified",
+      "exp": "Entry-level trainee",
+      "lo": 22000,
+      "hi": 36000,
+      "salaryNote": "₹22,000–36,000/month",
+      "tags": "Portfolio reporting|Asset allocation|KYC",
+      "duties": "Support portfolio reporting, asset allocation proposals and onboarding documents.",
+      "url": "https://in.finder.work/vacancy/474394079",
+      "postedAt": "2026-12-02"
     },
     {
       "company": "DECODRAMA",
@@ -1172,6 +1232,21 @@
       "postedAt": null
     },
     {
+      "company": "Cling Multi Solutions Private Limited",
+      "role": "Junior Revenue Cycle Representative – AR",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Fresher",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Six-month probation ₹10,000–15,000/month. After probation ₹2–2.2 lakh/year including variable pay.",
+      "tags": "Healthcare receivables|Claim follow-up|MS Office",
+      "duties": "Track unpaid insurance claims, identify denial reasons and document payment follow-ups.",
+      "url": "https://jeevikaindia.com/jobs.php?job=JEV2612807AA63E94",
+      "postedAt": null
+    },
+    {
       "company": "Maersk",
       "role": "A2 Accounting Associate",
       "location": "Chennai, Tamil Nadu",
@@ -1247,6 +1322,21 @@
       "postedAt": null
     },
     {
+      "company": "GIC Re (advertised on MyInternships.in)",
+      "role": "Accounting & Taxation Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "2026 graduates eligible",
+      "lo": 25000,
+      "hi": 25000,
+      "salaryNote": "₹25,000/month",
+      "tags": "GST|TDS|Bookkeeping|Excel",
+      "duties": "Support insurance accounting schedules, tax workings and reconciliation over three months.",
+      "url": "https://myinternships.in/internships/gic-re-accounting-and-taxation-intern-chennai-722557",
+      "postedAt": null
+    },
+    {
       "company": "StuCred",
       "role": "Accounts Payable Intern",
       "location": "Chennai",
@@ -1259,6 +1349,21 @@
       "tags": "Invoice processing|PO matching|Vendor reconciliation|Excel",
       "duties": "Match vendor invoices to purchase orders, prepare payment runs and track vendor balances.",
       "url": "https://myinternships.in/internships/stucred-accounts-payable-intern-chennai-0c61ef",
+      "postedAt": null
+    },
+    {
+      "company": "Vidwan Labs (advertised on MyInternships.in)",
+      "role": "Finance Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Recent graduates eligible",
+      "lo": 20000,
+      "hi": 20000,
+      "salaryNote": "₹20,000/month",
+      "tags": "MIS reporting|Budgeting|Excel|Data reconciliation",
+      "duties": "Help maintain Excel models and MIS summaries, check data and assist with invoicing and forecasts.",
+      "url": "https://myinternships.in/job/vidwan-labs-is-hiring-finance-intern-chennai-f76772",
       "postedAt": null
     },
     {
@@ -1352,6 +1457,36 @@
       "postedAt": "2026-12-21"
     },
     {
+      "company": "Fin Maverick",
+      "role": "Financial Planning & Analysis Intern – December intake",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Graduates eligible",
+      "lo": 30000,
+      "hi": 35000,
+      "salaryNote": "₹30,000–35,000/month",
+      "tags": "Budgeting|Forecasting|Variance analysis|Excel",
+      "duties": "Assist with budgeting and forecasts, compare actuals to plan and summarise financial trends during a four-month internship.",
+      "url": "https://trybotics.com/internship/work-from-home-financial-planning-analysis-fp-a-internship-at-fin-maverick1797669555",
+      "postedAt": "2026-12-19"
+    },
+    {
+      "company": "Fin Maverick",
+      "role": "Investment Banking Analyst Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Recent finance graduates eligible",
+      "lo": 20000,
+      "hi": 25000,
+      "salaryNote": "₹20,000–25,000/month",
+      "tags": "Valuation|Excel|Annual reports|Deal research",
+      "duties": "Build transaction comparisons, research listed-company filings and prepare supported valuation materials.",
+      "url": "https://trybotics.com/internship/work-from-home-investment-banking-analyst-internship-at-fin-maverick1796647518",
+      "postedAt": "2026-12-07"
+    },
+    {
       "company": "Edify Equity",
       "role": "Finance Equity Analyst Intern",
       "location": "Remote, India",
@@ -1395,6 +1530,21 @@
       "duties": "Track portfolio performance and research company financial data.",
       "url": "https://utern.ai/j/internshala-8c78mok",
       "postedAt": "2026-12-15"
+    },
+    {
+      "company": "Sevenhill Securities Limited",
+      "role": "Finance Intern – Futures Desk",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level internship",
+      "lo": 1500,
+      "hi": 30000,
+      "salaryNote": "₹1,500–30,000/month",
+      "tags": "Trade limits|Market operations|MS Office",
+      "duties": "Support the futures desk and monitor trader limits during a five-month remote internship.",
+      "url": "https://uternai.com/j/internshala-2a1wcmm",
+      "postedAt": "2026-12-04"
     },
     {
       "company": "Uservox",
@@ -1649,6 +1799,21 @@
       "tags": "Accounts payable|Procurement|Invoice processing",
       "duties": "Support vendor invoice processing, purchasing controls and payment accuracy.",
       "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678784_en",
+      "postedAt": null
+    },
+    {
+      "company": "Dekhega India",
+      "role": "Finance Intern (part-time)",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Graduates eligible",
+      "lo": 5000,
+      "hi": 10000,
+      "salaryNote": "₹5,000–10,000/month",
+      "tags": "Financial statements|Cash flow|Bank reconciliation",
+      "duties": "Assist with statements, forecasts, reconciliation and month-end reporting during a one-month internship.",
+      "url": "https://www.collegesearch.in/internships/finance-work-from-home-jobinternship-at-dekhega-india-3347702",
       "postedAt": null
     },
     {
@@ -2192,6 +2357,21 @@
       "postedAt": null
     },
     {
+      "company": "Regenxgen Biosolutions Private Limited",
+      "role": "Executive Accountant",
+      "location": "Chrompet, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹1.5–1.8 lakh/year",
+      "tags": "Tally ERP|Bank reconciliation|TDS|Excel",
+      "duties": "Maintain vouchers and receipts, calculate vendor TDS, reconcile bank and customer accounts and assist with purchasing records.",
+      "url": "https://www.placementindia.com/job-detail/executive-accountant-jobs-in-chrompet-chennai-for-regenxgen-biosolutions-private-limited-1138935.htm",
+      "postedAt": null
+    },
+    {
       "company": "KRK and Co LLP",
       "role": "Tax Accountant",
       "location": "Park Town, Chennai",
@@ -2249,6 +2429,21 @@
       "tags": "Tally|Excel|GST|Billing",
       "duties": "Handle receipts, payments and vouchers and assist with GST filings.",
       "url": "https://www.shine.com/jobs/accounts-executive-bcom-tally-knowledge-required/pran-surgicals-private-limited/20207220",
+      "postedAt": null
+    },
+    {
+      "company": "Fin Maverick",
+      "role": "Audit and Internal Control Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry-level internship",
+      "lo": 25000,
+      "hi": 30000,
+      "salaryNote": "₹25,000–30,000/month",
+      "tags": "Audit sampling|Internal controls|Excel|Audit evidence",
+      "duties": "Test transactions against invoices and approvals, document process walkthroughs and update risk-control records.",
+      "url": "https://www.shine.com/jobs/audit-and-internal-control-internship-wfh/fin-maverick/20167378",
       "postedAt": null
     },
     {
