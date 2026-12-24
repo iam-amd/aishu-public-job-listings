@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:04:47.183Z",
+  "updatedAt": "2026-12-24T03:09:13.420Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -227,6 +227,21 @@
       "postedAt": "2026-12-09"
     },
     {
+      "company": "HDFC Bank Ltd (advertised on Career Mart)",
+      "role": "Accounts & Taxation Analyst Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "0–1 year",
+      "lo": 19000,
+      "hi": 30000,
+      "salaryNote": "₹19,000–30,000 per month",
+      "tags": "Data validation|Excel reporting|Variance investigation",
+      "duties": "Validate finance datasets, investigate anomalies and prepare recurring dashboards and summaries.",
+      "url": "https://career-mart.com/jobs/accounts-taxation-analyst-intern-hdfc-bank-ltd-1cbc9",
+      "postedAt": "2026-12-09"
+    },
+    {
       "company": "HCLTech",
       "role": "Process Associate – Voice (billing and customer operations)",
       "location": "Chennai",
@@ -420,6 +435,66 @@
       "duties": "Record purchases and vendor payments, reconcile supplier accounts and maintain statutory working papers.",
       "url": "https://freehire.me/jobs/accounts-payable-assistant-digenie-ii3zj3to",
       "postedAt": "2026-11-26"
+    },
+    {
+      "company": "GetApprenti (confidential client)",
+      "role": "Finance Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 year",
+      "lo": 10000,
+      "hi": 15000,
+      "salaryNote": "₹10,000–15,000 per month",
+      "tags": "Financial analysis|Budget support|Data entry",
+      "duties": "Assist with financial data management, reporting and basic analysis.",
+      "url": "https://getapprenti.com/jobs/finance-intern-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "Impactree Data Technologies",
+      "role": "Account Executive",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "Hybrid",
+      "exp": "Fresher to 3 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Tally|Monthly reconciliation|GST|Payroll",
+      "duties": "Reconcile monthly accounts, update Tally, support statutory filings, raise invoices and track collections and cash flow.",
+      "url": "https://getfirsthire.com/jobs/account-executive-impactree-data-technologies-chennai-b529bfae0012897e36013db333c7c923173a7746cfd5c2363a6cfbbd6023e555",
+      "postedAt": "2026-12-23"
+    },
+    {
+      "company": "Techno Dot Academy of Finance",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "General ledger|Month-end reporting|Bank reconciliation|Excel",
+      "duties": "Maintain the general ledger, reconcile accounts, track fees and cash flow, and support audit and reporting.",
+      "url": "https://getfirsthire.com/jobs/accountant-techno-dot-academy-of-finance-chennai-6177f955cbbe5519f8eecc1071efb2930e39f67fdc2331534f54fc92dc491a1d",
+      "postedAt": "2026-12-23"
+    },
+    {
+      "company": "Vetri Ventures",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers eligible",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Tally|Bank reconciliation|Tax documentation|Excel",
+      "duties": "Prepare financial reports and tax documents, reconcile bank accounts and support audits and forecasting.",
+      "url": "https://getfirsthire.com/jobs/accountant-vetri-ventures-chennai-813492bcb5ba96f61f03e57d10eae3c39d5edc72504d34cd88f83779dcba7ff7",
+      "postedAt": "2026-12-23"
     },
     {
       "company": "Cyces Innovation Labs LLP",
@@ -737,6 +812,51 @@
       "postedAt": null
     },
     {
+      "company": "Digitide Solutions / Alldigi Tech",
+      "role": "Trainee – Payroll Processing",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Fresh commerce graduates",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Payroll verification|Attendance and deductions|Month-end reporting",
+      "duties": "Check attendance, overtime and deduction data, assist payroll runs and support period-end reporting.",
+      "url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/272848",
+      "postedAt": "2026-12-09"
+    },
+    {
+      "company": "Digitide Solutions / Alldigi Tech",
+      "role": "Trainee – Client Payroll Operations",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Recent graduates and freshers",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Payroll reconciliation|Tax calculations|Excel",
+      "duties": "Verify client payroll inputs, support tax calculations and reconcile payroll accounts during closing.",
+      "url": "https://iaceiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/272986",
+      "postedAt": "2026-12-10"
+    },
+    {
+      "company": "Cynosure Corporate Solutions",
+      "role": "Junior Accounting Processor",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "Unspecified",
+      "exp": "Freshers eligible",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Undisclosed",
+      "tags": "Invoice processing|Ledger verification|Reconciliation",
+      "duties": "Check supplier and customer invoices, reconcile bank and vendor balances and assist with closing documentation.",
+      "url": "https://in.finder.work/vacancy/442648895",
+      "postedAt": "2026-10-22"
+    },
+    {
       "company": "Standard Chartered Bank India (portal listing)",
       "role": "Wealth Management & Private Banking Trainee",
       "location": "Chennai",
@@ -872,6 +992,21 @@
       "postedAt": null
     },
     {
+      "company": "Thiru Associates",
+      "role": "Accountant",
+      "location": "Guindy / Adambakkam, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers eligible",
+      "lo": 10000,
+      "hi": 20000,
+      "salaryNote": "₹10,000–20,000 per month",
+      "tags": "Tally|GST|Income tax",
+      "duties": "Support accounting and tax work at an auditor’s office.",
+      "url": "https://in.indeed.com/viewjob?jk=658f40a400bbd46c",
+      "postedAt": null
+    },
+    {
       "company": "Desirous Global Consulting",
       "role": "Audit Assistant / Accounts Trainee",
       "location": "Chennai",
@@ -974,6 +1109,36 @@
       "tags": "Excel|Audit documentation|GST|Tamil and English",
       "duties": "Support senior staff on client audit, tax and compliance assignments.",
       "url": "https://in.indeed.com/viewjob?jk=fbd2d0694609ca77",
+      "postedAt": null
+    },
+    {
+      "company": "ASCLOUDSECURE (advertised on Jooble)",
+      "role": "Accounts Payable Executive – Fresher",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "No experience required",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹3–5 lakh annual CTC after probation.",
+      "tags": "Vendor reconciliation|GST|TDS|Excel",
+      "duties": "Process invoices and reimbursements, reconcile vendor and bank accounts, and support tax filings and period close.",
+      "url": "https://in.jooble.org/jdp/-1947962617231741509",
+      "postedAt": null
+    },
+    {
+      "company": "ASCLOUDSECURE (advertised on Jooble)",
+      "role": "Accounts Receivable Executive – Fresher",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "No experience required",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹3.2–5 lakh annual CTC after probation.",
+      "tags": "Receivables|Credit notes|Customer reconciliation",
+      "duties": "Track receivables and short payments, reconcile customer balances and document sales returns and credit notes.",
+      "url": "https://in.jooble.org/jdp/4212728805478211968",
       "postedAt": null
     },
     {
@@ -1172,6 +1337,21 @@
       "postedAt": "2026-12-20"
     },
     {
+      "company": "MINDKORP Technologies Private Limited (portal listing)",
+      "role": "ERP & Accounts Solutions Testing Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "Recent graduates eligible",
+      "lo": 10000,
+      "hi": 22000,
+      "salaryNote": "₹10,000–22,000 per month",
+      "tags": "Invoice validation|ERP testing|Ledger reconciliation|SQL basics",
+      "duties": "Test ledger, invoicing and reporting functions, document results and verify corrections.",
+      "url": "https://internshipshub.in/internships/mindkorp-technologies-private-limited-erp-and-accounts-solutions-testing-internship-chennai-202",
+      "postedAt": "2026-12-05"
+    },
+    {
       "company": "Clear (ClearTax), advertised on InternshipsHub",
       "role": "Tally Prime, GST Filing & Bookkeeping Intern",
       "location": "India (Bengaluru team)",
@@ -1229,21 +1409,6 @@
       "tags": "Audit testing|Bookkeeping",
       "duties": "Assist with audit evidence, process checks and reporting.",
       "url": "https://jeevikaindia.com/jobs.php?job=JEV2611E3CDB1DCD3",
-      "postedAt": null
-    },
-    {
-      "company": "Cling Multi Solutions Private Limited",
-      "role": "Junior Revenue Cycle Representative – AR",
-      "location": "Chennai",
-      "area": "Finance operations",
-      "mode": "Unspecified",
-      "exp": "Fresher",
-      "lo": null,
-      "hi": null,
-      "salaryNote": "Six-month probation ₹10,000–15,000/month. After probation ₹2–2.2 lakh/year including variable pay.",
-      "tags": "Healthcare receivables|Claim follow-up|MS Office",
-      "duties": "Track unpaid insurance claims, identify denial reasons and document payment follow-ups.",
-      "url": "https://jeevikaindia.com/jobs.php?job=JEV2612807AA63E94",
       "postedAt": null
     },
     {
@@ -1322,6 +1487,21 @@
       "postedAt": null
     },
     {
+      "company": "Piramal Finance (advertised on MyInternships.in)",
+      "role": "Finance Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "Recent commerce graduates",
+      "lo": 20000,
+      "hi": 20000,
+      "salaryNote": "₹20,000 per month",
+      "tags": "Financial reporting|Budgeting|Excel|Month-end close",
+      "duties": "Prepare schedules, reconciliations and budget reports for a lending finance team.",
+      "url": "https://myinternships.in/internships/6a686045ad232340b91c01b4",
+      "postedAt": null
+    },
+    {
       "company": "GIC Re (advertised on MyInternships.in)",
       "role": "Accounting & Taxation Intern",
       "location": "Chennai",
@@ -1397,18 +1577,18 @@
       "postedAt": "2026-11-26"
     },
     {
-      "company": "InvestSmart Advisors",
-      "role": "Mutual Fund Document Scrutiny Associate",
-      "location": "Remote, India",
-      "area": "Finance operations",
+      "company": "Vigilant Audit Works (portal listing)",
+      "role": "Junior Audit Data Collector",
+      "location": "India",
+      "area": "Audit",
       "mode": "Remote in India",
       "exp": "Freshers eligible",
-      "lo": 17000,
-      "hi": 24000,
-      "salaryNote": "",
-      "tags": "KYC|Document verification|Compliance",
-      "duties": "Review forms and update records, escalating document discrepancies.",
-      "url": "https://rojgaarbharatgovt.com/job/mutual-fund-document-scrutiny-associate-126",
+      "lo": 16000,
+      "hi": 23000,
+      "salaryNote": "₹16,000–23,000 per month",
+      "tags": "Voucher checks|Exception reporting|Excel",
+      "duties": "Check supporting vouchers, maintain status sheets and escalate discrepancies.",
+      "url": "https://rojgaarbharatgovt.com/job/junior-audit-data-collector-remote-129",
       "postedAt": null
     },
     {
@@ -1443,18 +1623,33 @@
     },
     {
       "company": "EvoNexis",
-      "role": "Finance Intern",
+      "role": "Finance Intern – 23 December intake",
       "location": "India",
       "area": "Internship",
       "mode": "Remote in India",
       "exp": "Entry-level internship",
       "lo": 10000,
       "hi": 19000,
-      "salaryNote": "₹10,000–19,000 per month",
-      "tags": "Budgeting|Month-end close|Excel|Tally",
-      "duties": "Assist with forecasts, financial reports and month-end close over three months.",
-      "url": "https://trybotics.com/internship/work-from-home-finance-internship-at-evonexis1797834192",
-      "postedAt": "2026-12-21"
+      "salaryNote": "₹8,000–15,000 fixed plus ₹2,000–4,000 incentive per month.",
+      "tags": "Budgeting|Variance analysis|Excel|Tally",
+      "duties": "Assist with budgets, forecasts, finance reports and monthly closing during a three-month internship.",
+      "url": "https://trybotics.com/internship/work-from-home-finance-internship-at-evonexis1798003448",
+      "postedAt": "2026-12-23"
+    },
+    {
+      "company": "The Affordable Organic Store",
+      "role": "Finance Intern",
+      "location": "India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Recent B.Com and M.Com graduates eligible",
+      "lo": 5000,
+      "hi": 6000,
+      "salaryNote": "₹5,000–6,000 per month",
+      "tags": "Payment tracking|Excel|Google Sheets|Expense records",
+      "duties": "Track payments, courier balances and advertising account recharges and maintain transaction records.",
+      "url": "https://trybotics.com/internship/work-from-home-finance-internship-at-the-affordable-organic-store1798003483",
+      "postedAt": "2026-12-23"
     },
     {
       "company": "Fin Maverick",
@@ -1847,6 +2042,21 @@
       "postedAt": "2026-11-12"
     },
     {
+      "company": "AccordPro Private Limited",
+      "role": "Jr. Accounts Executive – US Accounting",
+      "location": "Vadapalani, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–2 years",
+      "lo": 15000,
+      "hi": 20000,
+      "salaryNote": "₹15,000–20,000 per month",
+      "tags": "Bank reconciliation|AP and AR|QuickBooks|Month-end close",
+      "duties": "Process invoices and payments, reconcile bank and card accounts and prepare schedules for monthly and year-end close.",
+      "url": "https://www.glassdoor.co.in/job-listing/jr-accounts-executive-accordpro-private-limited-JV_KO0%2C21_KE22%2C47.htm?jl=1010359574646",
+      "postedAt": null
+    },
+    {
       "company": "insiderOne AI",
       "role": "Accounting Intern",
       "location": "Remote for residents in or near Chennai",
@@ -1919,6 +2129,21 @@
       "tags": "Excel|Budget variance|Cash runway",
       "duties": "Track revenue, spending and runway against budget and prepare management updates.",
       "url": "https://www.insiderone.in/jobs/financial-analyst-intern-at-insiderone-ai-remote-7b2311b8-d547-4f85-bafb-47191de0b18b",
+      "postedAt": null
+    },
+    {
+      "company": "Priberry",
+      "role": "Financial Analyst Intern",
+      "location": "Chennai and nearby areas",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Students and recent graduates",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Excel|Cost modelling|Payout reconciliation|Variance analysis",
+      "duties": "Verify expert payouts against approved hours, model project margins and explain differences between actual and planned spend.",
+      "url": "https://www.insiderone.in/jobs/financial-analyst-intern-at-priberry-chennai-0ae8589a-c19e-491e-bed5-f3ee8b93bc90",
       "postedAt": null
     },
     {
