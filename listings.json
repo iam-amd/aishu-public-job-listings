@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:06:08.741Z",
+  "updatedAt": "2026-12-26T02:59:44.100Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -480,6 +480,36 @@
       "duties": "Maintain purchase and sales invoices and coordinate records and dispatch follow-up.",
       "url": "https://getfirsthire.com/jobs/account-executive-redstag-logistics-chennai-440f34c501309adaf0b3e35d4feebc942089109f551c6a13cdbd8e895d6c6697",
       "postedAt": "2026-12-18"
+    },
+    {
+      "company": "Accto",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers considered; startup experience preferred",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "General ledger|GST|Forecasting|Excel",
+      "duties": "Maintain client ledgers, review financial statements, reconcile balances and prepare cash forecasts for startups.",
+      "url": "https://getfirsthire.com/jobs/accountant-accto-chennai-d27a530c2e5b8c1d3a39c28f54c88f60ce50425b2b5909d25224f7df1ba4cebc",
+      "postedAt": "2026-12-25"
+    },
+    {
+      "company": "FCS Filings",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher listing; related experience preferred",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Excel|Tally or QuickBooks|General ledger|Financial reporting",
+      "duties": "Maintain books, reconcile bank balances, prepare statements and support audit and tax documentation.",
+      "url": "https://getfirsthire.com/jobs/accountant-fcs-filings-chennai-eadcee32942d25f1914b2850f818da7f737be6726af6f1d943ef99d7db606063",
+      "postedAt": "2026-12-25"
     },
     {
       "company": "Techno Dot Academy of Finance",
@@ -1412,6 +1442,21 @@
       "postedAt": null
     },
     {
+      "company": "Marva Group",
+      "role": "Junior Accountant",
+      "location": "India",
+      "area": "Accounting",
+      "mode": "Remote in India",
+      "exp": "0–2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Excel|TallyPrime|Bank reconciliation|Month-end close",
+      "duties": "Maintain ledgers, process payables and receivables, reconcile bank accounts and assist with month-end close.",
+      "url": "https://in.linkedin.com/jobs/view/junior-accountant-at-marva-group-4503832148",
+      "postedAt": "2026-12-23"
+    },
+    {
       "company": "Maxwell Centre for Industrial Training & Development",
       "role": "Junior Accountant",
       "location": "Chennai, Tamil Nadu",
@@ -1739,21 +1784,6 @@
       "tags": "Voucher checks|Exception reporting|Excel",
       "duties": "Check supporting vouchers, maintain status sheets and escalate discrepancies.",
       "url": "https://rojgaarbharatgovt.com/job/junior-audit-data-collector-remote-129",
-      "postedAt": null
-    },
-    {
-      "company": "KhataOnline Consultants",
-      "role": "Tally Data Punching Operator",
-      "location": "Remote, India",
-      "area": "Finance operations",
-      "mode": "Remote in India",
-      "exp": "Freshers eligible",
-      "lo": 15000,
-      "hi": 21000,
-      "salaryNote": "",
-      "tags": "Tally|Purchase vouchers|Sales vouchers",
-      "duties": "Maintain accounting records and status sheets for voucher-entry work.",
-      "url": "https://rojgaarbharatgovt.com/job/tally-data-punching-operator-wfh-128",
       "postedAt": null
     },
     {
@@ -2162,6 +2192,21 @@
       "postedAt": null
     },
     {
+      "company": "Manoj B Kriplani",
+      "role": "Tally Operator",
+      "location": "George Town, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Any experience",
+      "lo": 15000,
+      "hi": 17000,
+      "salaryNote": "₹15,000–17,000 per month",
+      "tags": "Tally ERP|Billing|Cash handling",
+      "duties": "Prepare bills manually and in Tally and handle cash.",
+      "url": "https://www.apna.co/job/chennai/tally-operator-388385114",
+      "postedAt": null
+    },
+    {
       "company": "Dekhega India",
       "role": "Finance Intern (part-time)",
       "location": "India",
@@ -2294,6 +2339,21 @@
       "tags": "Excel|Bookkeeping|Budget reporting",
       "duties": "Work covers excel, bookkeeping, budget reporting.",
       "url": "https://www.insiderone.in/jobs/finance-and-accounting-intern-at-insiderone-ai-chennai-a4d48c1a-1ebf-4f4a-92a7-437e91793e90",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Finance Intern – Payroll and Payments",
+      "location": "Remote for residents in or near Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level; recent graduates eligible",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Payroll|Excel|Payment reconciliation",
+      "duties": "Prepare payroll and stipend schedules, check approvals and reconcile payouts across payment providers.",
+      "url": "https://www.insiderone.in/jobs/finance-intern-payroll-and-payments-at-insiderone-ai-chennai-3bd637de-a9b7-4995-b92e-f8a5e3428713",
       "postedAt": null
     },
     {
@@ -2759,6 +2819,21 @@
       "tags": "Excel|Tally|GST|TDS",
       "duties": "Record daily entries, prepare sales and purchase invoices and maintain payable and receivable balances.",
       "url": "https://www.jobhai.com/accountant-junior-accountant-job-in-talentara-business-solutions-private-limited-guindy-chennai-0-to-2-years-1790060709-8388662-jid",
+      "postedAt": null
+    },
+    {
+      "company": "WNS Global Services Private Limited",
+      "role": "Lead Associate – Finance and Accounts",
+      "location": "Maraimalai Nagar, Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Portal lists 0–1 years; specialist exposure requested",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Receivables|Billing|Bank reconciliation|Oracle",
+      "duties": "Raise invoices, reconcile settlements and bank balances, maintain debtor ageing and prepare audit schedules.",
+      "url": "https://www.jobhai.com/accountant-lead-associate-finance-and-accounts-job-in-wns-global-services-private-limited-maraimalai-nagar-chennai-0-to-1-years-1797773513-8869171-jid",
       "postedAt": null
     },
     {
