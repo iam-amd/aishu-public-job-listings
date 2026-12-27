@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:59:44.100Z",
+  "updatedAt": "2026-12-27T03:01:25.222Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -123,21 +123,6 @@
     },
     {
       "company": "Fin Maverick",
-      "role": "Finance Dashboard and Business Intelligence Intern",
-      "location": "Remote, India",
-      "area": "Internship",
-      "mode": "Remote in India",
-      "exp": "Freshers accepted",
-      "lo": 25000,
-      "hi": 30000,
-      "salaryNote": "",
-      "tags": "SQL|BI dashboards|KPI validation",
-      "duties": "Six months. Build dashboard metrics and validate them against ledgers. Advertised start window ends 26 December.",
-      "url": "https://broxer.com/internships/finance-dashboard-and-business-intelligence-intern-remote-n60f3e",
-      "postedAt": null
-    },
-    {
-      "company": "Fin Maverick",
       "role": "Finance Data Analyst Intern",
       "location": "Remote, India",
       "area": "Internship",
@@ -212,6 +197,21 @@
       "postedAt": "2026-12-09"
     },
     {
+      "company": "Haritha Automation Private Limited",
+      "role": "Junior Accountant",
+      "location": "Periyamet, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers only",
+      "lo": 15000,
+      "hi": 18000,
+      "salaryNote": "₹15,000–18,000 per month",
+      "tags": "TallyPrime|GST|Invoices|Excel",
+      "duties": "Record purchases and sales, maintain customer and vendor balances, and support GST documentation and bank reconciliation.",
+      "url": "https://candidate-seo.apna.co/job/chennai/junior-accountant-10048153",
+      "postedAt": null
+    },
+    {
       "company": "HDFC Bank Ltd (advertised on Career Mart)",
       "role": "Accounts & Taxation Analyst Intern",
       "location": "Chennai",
@@ -239,6 +239,21 @@
       "tags": "Billing|Cash application|Customer communication",
       "duties": "Process customer transactions, maintain account records and support billing, disputes, collections or customer service according to team assignment.",
       "url": "https://careers.hcltech.com/job/Process-Associate-Voice/201188-en_US",
+      "postedAt": null
+    },
+    {
+      "company": "HCLTech",
+      "role": "Process Associate – Cash Application and Receivables",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Fresher",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Cash application|Receivables|Reconciliation|Excel",
+      "duties": "Apply customer receipts to invoices, investigate partial payments and prepare ageing reports.",
+      "url": "https://careers.hcltech.com/job/Process-Associate/180020-en_US/",
       "postedAt": null
     },
     {
@@ -273,6 +288,21 @@
     },
     {
       "company": "HCLTech",
+      "role": "Process Associate – Collections",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Collections|Ageing reports|Payment follow-up|ERP",
+      "duties": "Follow up on overdue debts, record promises to pay and investigate short payments.",
+      "url": "https://careers.hcltech.com/job/Process-Associate/188850-en_US/",
+      "postedAt": null
+    },
+    {
+      "company": "HCLTech",
       "role": "Process Associate – Finance & Accounting",
       "location": "Chennai",
       "area": "Finance operations",
@@ -284,6 +314,21 @@
       "tags": "AP and AR|Reporting|ERP",
       "duties": "Validate invoices, reconcile balances and support billing and month-end close.",
       "url": "https://careers.hcltech.com/job/Process-Associate/190306-en_US/",
+      "postedAt": null
+    },
+    {
+      "company": "HCLTech",
+      "role": "Process Associate – Billing, Disputes and Customer Operations",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Fresher to 2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Billing|Dispute resolution|Customer communication|Order to cash",
+      "duties": "Process transactions across billing, disputes, cash application and customer support according to the assigned team.",
+      "url": "https://careers.hcltech.com/job/Process-Associate/201185-en_US/",
       "postedAt": null
     },
     {
@@ -542,6 +587,21 @@
       "postedAt": "2026-12-23"
     },
     {
+      "company": "Vijayaraja Paints Private Limited",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "Hybrid",
+      "exp": "Fresher listing",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Inventory accounting|Excel|GST|Bank reconciliation",
+      "duties": "Reconcile bank and supplier balances, support inventory costing and budgeting, and prepare records for statutory reviews.",
+      "url": "https://getfirsthire.com/jobs/accountant-vijayaraja-paints-chennai-565578dd61434dfbaccd696cc6f215b14acb61727a59812bd19ccefde7f227e8",
+      "postedAt": "2026-12-26"
+    },
+    {
       "company": "Cyces Innovation Labs LLP",
       "role": "Accounts & Finance Associate",
       "location": "Chennai",
@@ -750,6 +810,21 @@
       "duties": "Support billing, GST returns, TDS processing, payroll and audit-related accounting.",
       "url": "https://getfirsthire.com/jobs/junior-account-executive-gvs-finserv-consultant-chennai-56bde33e93c1b842e0da6b24f66f7a0fd71db83214f1329d338065e3d2e526ca",
       "postedAt": "2026-12-22"
+    },
+    {
+      "company": "okuu",
+      "role": "Junior Accountant / Admin",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Excel|Bank reconciliation|Month-end close|General ledger",
+      "duties": "Post entries, reconcile bank and vendor balances, and assist with audit documents, inventory records and month-end close.",
+      "url": "https://getfirsthire.com/jobs/junior-accountant-admin-okuu-chennai-62d3b353a90ca2f8c360f823bd2339d0b2b49eb98e7db46a0ccdbe156aed5c60",
+      "postedAt": "2026-12-26"
     },
     {
       "company": "Synmac Consultants Tamil Nadu",
@@ -975,6 +1050,21 @@
       "duties": "Track market data and assist with models and trading strategy reviews.",
       "url": "https://hopincareers.com/jobs/finance-internship-pipraiser-37852",
       "postedAt": null
+    },
+    {
+      "company": "PKPI (advertised on Hopin Careers)",
+      "role": "Junior Accountant",
+      "location": "Remote, India",
+      "area": "Accounting",
+      "mode": "Remote in India",
+      "exp": "Fresh graduates eligible",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Accounting principles|Reporting|Excel|English",
+      "duties": "Assist with financial reporting, documentation and analysis for an international accounting team.",
+      "url": "https://hopincareers.com/jobs/junior-accountant-pkpi-e6a877a8",
+      "postedAt": "2026-08-21"
     },
     {
       "company": "Digitide Solutions / Alldigi Tech",
@@ -1382,21 +1472,6 @@
       "postedAt": null
     },
     {
-      "company": "MediNex Workforce",
-      "role": "Financial Analyst Intern",
-      "location": "India",
-      "area": "Internship",
-      "mode": "Remote in India",
-      "exp": "Fresher / entry level",
-      "lo": 16500,
-      "hi": 16500,
-      "salaryNote": "",
-      "tags": "Budgeting|Financial analysis|Excel",
-      "duties": "Work covers budgeting, financial analysis, excel.",
-      "url": "https://in.linkedin.com/jobs/view/financial-analyst-intern-entry-level-freshers-welcome-at-medinex-workforce-4499001934",
-      "postedAt": null
-    },
-    {
       "company": "ThinkNovaa Pvt. Ltd.",
       "role": "Financial Analyst Intern",
       "location": "Remote, India",
@@ -1697,6 +1772,36 @@
       "postedAt": null
     },
     {
+      "company": "Northern Arc (advertised on MyInternships.in)",
+      "role": "Finance & Accounts Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "Students and recent graduates",
+      "lo": 11500,
+      "hi": 11500,
+      "salaryNote": "₹11,500 per month",
+      "tags": "Journal entries|Excel|Tally|Reconciliation",
+      "duties": "Assist with invoice entries, account reconciliation and month-end schedules.",
+      "url": "https://myinternships.in/internships/6a983dc5d27933b82e72bfb5",
+      "postedAt": null
+    },
+    {
+      "company": "Branch International (advertised on MyInternships.in)",
+      "role": "Junior Accountant (Fresher) – Internship",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Recent graduates eligible",
+      "lo": 17000,
+      "hi": 17000,
+      "salaryNote": "₹17,000 per month",
+      "tags": "Tally|GST|TDS|Journal entries",
+      "duties": "Support daily accounting entries, reconcile balances and prepare statutory working papers.",
+      "url": "https://myinternships.in/internships/branch-international-junior-accountant-fresher-chennai-3f93b7",
+      "postedAt": null
+    },
+    {
       "company": "GIC Re (advertised on MyInternships.in)",
       "role": "Accounting & Taxation Intern",
       "location": "Chennai",
@@ -1770,21 +1875,6 @@
       "duties": "Work covers tally, excel, journal entries.",
       "url": "https://remoshift.com/job/accountant-fresher-wfh-ec3ca7be",
       "postedAt": "2026-11-26"
-    },
-    {
-      "company": "Vigilant Audit Works (portal listing)",
-      "role": "Junior Audit Data Collector",
-      "location": "India",
-      "area": "Audit",
-      "mode": "Remote in India",
-      "exp": "Freshers eligible",
-      "lo": 16000,
-      "hi": 23000,
-      "salaryNote": "₹16,000–23,000 per month",
-      "tags": "Voucher checks|Exception reporting|Excel",
-      "duties": "Check supporting vouchers, maintain status sheets and escalate discrepancies.",
-      "url": "https://rojgaarbharatgovt.com/job/junior-audit-data-collector-remote-129",
-      "postedAt": null
     },
     {
       "company": "BrandTon Business Solutions (via Jobgether)",
@@ -2268,6 +2358,21 @@
     },
     {
       "company": "insiderOne AI",
+      "role": "Accounting and Bookkeeping Intern – Chennai",
+      "location": "Remote for residents in or near Chennai",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 years",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Tally|GST invoices|Payment gateway reconciliation",
+      "duties": "Record weekly sales and bills, reconcile gateway settlements and prepare a month-end trial balance.",
+      "url": "https://www.insiderone.in/jobs/accounting-and-bookkeeping-intern-at-insiderone-ai-chennai-5d929a9f-4540-4d94-8841-75689b805cde",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
       "role": "Accounting and Bookkeeping Intern",
       "location": "Remote, India",
       "area": "Internship",
@@ -2279,6 +2384,21 @@
       "tags": "Tally|GST|Bank reconciliation",
       "duties": "Maintain ledgers and GST invoice records, reconcile bank and gateway settlements, and prepare a trial balance.",
       "url": "https://www.insiderone.in/jobs/accounting-and-bookkeeping-intern-at-insiderone-ai-remote-ad98e525-c0ce-40b3-aea5-19fd6144dae0",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Accounting and Taxation Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 years",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "GST|TDS|Excel|Trial balance",
+      "duties": "Reconcile purchase invoices to supplier GST filings, track TDS and assist with trial balance preparation.",
+      "url": "https://www.insiderone.in/jobs/accounting-and-taxation-intern-at-insiderone-ai-remote-3d5e75c4-c33b-4d5d-b7d3-1866ae85aeab",
       "postedAt": null
     },
     {
@@ -2325,6 +2445,21 @@
       "duties": "Record invoices, expenses and payments, match bank entries and summarise monthly cash movements.",
       "url": "https://www.insiderone.in/jobs/bookkeeping-intern-at-insiderone-ai-remote-29d8cdb2-d0d3-4bdc-a387-b6baa19a46f2",
       "postedAt": "2026-12-18"
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Bookkeeping Operations Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 years",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Journal entries|Expense reporting|Bank reconciliation",
+      "duties": "Post journals, complete weekly bank matching and prepare expense summaries with supporting records.",
+      "url": "https://www.insiderone.in/jobs/bookkeeping-operations-intern-at-insiderone-ai-remote-15e6455a-adfa-41a0-8356-e22cb4ac71ac",
+      "postedAt": null
     },
     {
       "company": "insiderOne AI",
@@ -2430,6 +2565,21 @@
       "duties": "Build signup, cost and cash forecasts and compare scenarios against explicit assumptions.",
       "url": "https://www.insiderone.in/jobs/financial-modelling-intern-at-insiderone-ai-remote-c5bcd745-aaf1-4aa0-93f3-a1531748beba",
       "postedAt": "2026-12-18"
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Ledger Operations Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 years",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "General ledger|Bank reconciliation|Accounts payable",
+      "duties": "Post financial transactions, reconcile bank and vendor accounts and check invoices against payables records.",
+      "url": "https://www.insiderone.in/jobs/ledger-operations-intern-at-insiderone-ai-remote-ba7d167d-1730-4202-8be9-0a5a217687cd",
+      "postedAt": null
     },
     {
       "company": "Borromean Trading",
@@ -2624,6 +2774,21 @@
       "tags": "Tally|Excel|Taxation",
       "duties": "Maintain accounting records and support reporting and accounts payable. Advertised as paid, amount undisclosed.",
       "url": "https://www.jobaaj.com/job/sulekha-interns-with-stipend-chennai-0-to-1-years-1915452",
+      "postedAt": null
+    },
+    {
+      "company": "Synmac Consultants Pvt. Ltd.",
+      "role": "Junior Accounts Officer",
+      "location": "Kodambakkam, Chennai and other offices",
+      "area": "Tax",
+      "mode": "On-site",
+      "exp": "Freshers join as trainees",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Training stipend undisclosed",
+      "tags": "GST returns|ROC compliance|Voucher audit|Income tax",
+      "duties": "Support tax returns, check vouchers, maintain books and assist with company registration and compliance work.",
+      "url": "https://www.jobaaj.com/job/synmac-consultants-pvt-ltd-junior-accounts-officer-chennai-kodambakkam-coimbatore-rs-puram-delhi-ncr-0-to-5-years-2310679",
       "postedAt": null
     },
     {
