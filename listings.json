@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:01:25.222Z",
+  "updatedAt": "2026-12-28T03:08:14.070Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -14,21 +14,6 @@
       "tags": "Tally|GST|Income tax",
       "duties": "Assist an audit practice with accounting and learn GST and income tax work. Walk-in 23–31 December 2026, except Sunday, 10 am–4 pm.",
       "url": "https://apna-seo.production.infra.apna.co/job/chennai-region/account-executive-accounting-69224008",
-      "postedAt": null
-    },
-    {
-      "company": "Ram Technologies",
-      "role": "Junior Account Assistant",
-      "location": "George Town, Chennai",
-      "area": "Accounting",
-      "mode": "On-site",
-      "exp": "Freshers accepted",
-      "lo": 12000,
-      "hi": 15000,
-      "salaryNote": "",
-      "tags": "Tally|GST|Bookkeeping",
-      "duties": "Maintain accounts and support Tally users and GST updates. Applications close 27 December.",
-      "url": "https://apna-seo.production.infra.apna.co/job/chennai/junior-account-assistant-484162214",
       "postedAt": null
     },
     {
@@ -75,21 +60,6 @@
       "duties": "Prepare close schedules and working papers, reconcile accounts and help consolidate financial data.",
       "url": "https://broxer.com/internships/accounting-and-financial-reporting-internship-remote-ty2hv2",
       "postedAt": "2026-11-20"
-    },
-    {
-      "company": "Artklim",
-      "role": "Accounting & Bookkeeping Intern",
-      "location": "India",
-      "area": "Internship",
-      "mode": "Remote in India",
-      "exp": "Entry-level internship",
-      "lo": 5000,
-      "hi": 6000,
-      "salaryNote": "₹5,000–6,000 per month",
-      "tags": "Bookkeeping|Bank reconciliation|Spreadsheets",
-      "duties": "Maintain sales, purchase and expense records and reconcile accounts in a three-month part-time internship.",
-      "url": "https://broxer.com/internships/accounting-bookkeeping-internship-remote-part-time-tjh227",
-      "postedAt": "2026-11-27"
     },
     {
       "company": "JP IT STAFFING LLC",
@@ -239,6 +209,21 @@
       "tags": "Billing|Cash application|Customer communication",
       "duties": "Process customer transactions, maintain account records and support billing, disputes, collections or customer service according to team assignment.",
       "url": "https://careers.hcltech.com/job/Process-Associate-Voice/201188-en_US",
+      "postedAt": null
+    },
+    {
+      "company": "HCLTech",
+      "role": "Process Associate – Order to Cash Customer Service",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "Fresher",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Order management|Order to cash|Customer communication",
+      "duties": "Support customer order processing, coordinate fulfilment and answer order-related questions.",
+      "url": "https://careers.hcltech.com/job/Process-Associate/175068-en_US/",
       "postedAt": null
     },
     {
@@ -482,6 +467,21 @@
       "postedAt": null
     },
     {
+      "company": "GetApprenti (confidential client)",
+      "role": "Finance Operations Intern",
+      "location": "Remote, Chennai, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 year",
+      "lo": 10000,
+      "hi": 15000,
+      "salaryNote": "₹10,000–15,000 per month",
+      "tags": "Excel|Financial analysis|Data entry",
+      "duties": "Enter financial data, prepare reports and assist with statement analysis.",
+      "url": "https://getapprenti.com/jobs/finance-operations-intern-chennai",
+      "postedAt": null
+    },
+    {
       "company": "Impactree Data Technologies",
       "role": "Account Executive",
       "location": "Chennai",
@@ -705,6 +705,36 @@
       "duties": "Assist with compliance and accounts work within assigned deadlines.",
       "url": "https://getfirsthire.com/jobs/compliance-and-accounts-executive-synmac-consultants-tamil-nadu-chennai-67aae53f91995713de177df5853cc0169a16c153736347f2dd0a7bd18c03e174",
       "postedAt": "2026-12-19"
+    },
+    {
+      "company": "KOMOS Automotive India Private Limited",
+      "role": "Costing",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Fresher listing; manufacturing exposure preferred",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Standard costing|Excel|Bills of materials|Variance analysis",
+      "duties": "Estimate material, labour and overhead costs, check supplier quotations and analyse cost variances.",
+      "url": "https://getfirsthire.com/jobs/costing-komos-automotive-india-chennai-e2cc8c26884bc3c7f7c860537288d53ae336c2f9a55fbef151ec94e70d2d4a8a",
+      "postedAt": "2026-12-26"
+    },
+    {
+      "company": "Seco Komos Automotive",
+      "role": "Costing Trainee",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Cost estimates|Supplier rate analysis|Cost control",
+      "duties": "Prepare cost estimates, compare supplier rates and support cost-control work with project teams.",
+      "url": "https://getfirsthire.com/jobs/costing-trainee-seco-komos-automotive-chennai-6e04c27a05b12ad23348f93e2fae13c14657cc1f42f699f36c983f73ae6cc136",
+      "postedAt": "2026-12-03"
     },
     {
       "company": "Crew Kraftorz",
@@ -962,6 +992,21 @@
       "postedAt": "2026-12-19"
     },
     {
+      "company": "Greams Stationeries & General Merchants",
+      "role": "Junior Accountant / Accounting Trainee",
+      "location": "Chennai, OMR corridor",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Junior track 0–2 years; graduates eligible",
+      "lo": 15000,
+      "hi": 20000,
+      "salaryNote": "₹15,000–20,000 per month for junior track; trainee stipend amount undisclosed",
+      "tags": "Invoicing|B2B ledgers|GST|Month-end reconciliation",
+      "duties": "Process invoices and corporate bills and track warehouse ledger entries during employer-paid onboarding.",
+      "url": "https://getfirsthire.com/jobs/walk-in-junior-accountant-senior-accounts-executive-with-paid-training-greams-96d969679994c1cc75b4db0fd99267e59fabef1bc4528a1c8256fff255db5fea",
+      "postedAt": "2026-12-27"
+    },
+    {
       "company": "Y V Seshachalam & Co",
       "role": "Tally and Accounts Operator",
       "location": "Chetpet, Chennai",
@@ -1169,6 +1214,21 @@
       "tags": "Tally|Excel|GST and TDS",
       "duties": "Maintain journal entries and support tax returns, audit documentation and client coordination.",
       "url": "https://in.indeed.com/m/viewjob?jk=a031a2cc11b1a826",
+      "postedAt": null
+    },
+    {
+      "company": "KEYKODERS",
+      "role": "Junior Accountant Intern – Fresher",
+      "location": "Tambaram, Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Fresher",
+      "lo": 3000,
+      "hi": 3000,
+      "salaryNote": "₹3,000 per month",
+      "tags": "Excel|Vouchers|Billing|Bank reconciliation",
+      "duties": "Prepare bills and vouchers, update sales and purchase records and assist with bank reconciliation.",
+      "url": "https://in.indeed.com/m/viewjob?jk=a42bb27b4b8e8dab",
       "postedAt": null
     },
     {
@@ -1472,6 +1532,21 @@
       "postedAt": null
     },
     {
+      "company": "Brunos Wild Essentials",
+      "role": "Finance Executive – Accounts & Operations",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher listing; statement preparation skills requested",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Pay not disclosed",
+      "tags": "Month-end close|Excel|GST|Financial statements",
+      "duties": "Maintain ledgers, support month-end and year-end closing, review statements and monitor cash flow.",
+      "url": "https://in.linkedin.com/jobs/view/finance-excecutive-accounts-operations-at-brunos-wild-essentials-4505287916",
+      "postedAt": "2026-12-27"
+    },
+    {
       "company": "ThinkNovaa Pvt. Ltd.",
       "role": "Financial Analyst Intern",
       "location": "Remote, India",
@@ -1709,6 +1784,21 @@
       "tags": "Bookkeeping|Invoice processing|Reporting",
       "duties": "Record invoices and payments and assist with financial reports.",
       "url": "https://metrohires.com/jobs/accounting-trainee-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "MetroHires (confidential client)",
+      "role": "Accounts Trainee – Internship",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": 15000,
+      "hi": 20000,
+      "salaryNote": "₹15,000–20,000 per month",
+      "tags": "Bookkeeping|Excel|Invoicing",
+      "duties": "Support daily bookkeeping, prepare invoices and help produce financial reports.",
+      "url": "https://metrohires.com/jobs/accounts-trainee-chennai",
       "postedAt": null
     },
     {
@@ -2282,6 +2372,36 @@
       "postedAt": null
     },
     {
+      "company": "Kingsman Ventures Private Limited",
+      "role": "Accountant",
+      "location": "T. Nagar, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Any experience",
+      "lo": 15000,
+      "hi": 30000,
+      "salaryNote": "₹15,000–30,000 per month",
+      "tags": "Accounting|Commerce|Basic English",
+      "duties": "Full-time day-shift role in accounting and taxation. Detailed assignments undisclosed.",
+      "url": "https://www.apna.co/job/chennai/accountant-334767542",
+      "postedAt": null
+    },
+    {
+      "company": "Icy Aircon Service Center",
+      "role": "Accounts and Customer Care Executive",
+      "location": "Korattur, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Any experience",
+      "lo": 15000,
+      "hi": 30000,
+      "salaryNote": "₹15,000–30,000 per month",
+      "tags": "GST|TDS|Inventory|Customer coordination",
+      "duties": "Handle tax records, purchase invoices and stock follow-ups; coordinate service calls and resolve customer queries.",
+      "url": "https://www.apna.co/job/chennai/accounts-and-customer-care-executive-wanted-381362338",
+      "postedAt": null
+    },
+    {
       "company": "Manoj B Kriplani",
       "role": "Tally Operator",
       "location": "George Town, Chennai",
@@ -2478,6 +2598,51 @@
     },
     {
       "company": "insiderOne AI",
+      "role": "Finance and Accounting Intern – India remote",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Excel|Bookkeeping|Budget reporting",
+      "duties": "Match income and expenses to bank statements, retain supporting records and report budget differences.",
+      "url": "https://www.insiderone.in/jobs/finance-and-accounting-intern-at-insiderone-ai-remote-a5e15ffb-e206-4077-a64d-890515c93535",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Finance Automation Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Python|Pandas|Excel",
+      "duties": "Automate bank-to-invoice matching and expense summaries, and validate totals against spreadsheets.",
+      "url": "https://www.insiderone.in/jobs/finance-automation-intern-at-insiderone-ai-remote-37c25ae3-cf15-49cf-8548-29105f1160b1",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Finance Data Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Excel|Pandas|Reconciliation",
+      "duties": "Check gateway payments against invoices, clean expense exports and document data corrections.",
+      "url": "https://www.insiderone.in/jobs/finance-data-intern-at-insiderone-ai-remote-e4be7f7f-7d3d-4bc9-a7f8-f3c777a936c3",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
       "role": "Finance Intern – Payroll and Payments",
       "location": "Remote for residents in or near Chennai",
       "area": "Internship",
@@ -2489,6 +2654,36 @@
       "tags": "Payroll|Excel|Payment reconciliation",
       "duties": "Prepare payroll and stipend schedules, check approvals and reconcile payouts across payment providers.",
       "url": "https://www.insiderone.in/jobs/finance-intern-payroll-and-payments-at-insiderone-ai-chennai-3bd637de-a9b7-4995-b92e-f8a5e3428713",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Finance Intern – Tax and Compliance",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "GST|Income tax|TDS|Accounting",
+      "duties": "Prepare GST and TDS workings with advisers, check invoice tax treatment and organise audit records.",
+      "url": "https://www.insiderone.in/jobs/finance-intern-tax-and-compliance-at-insiderone-ai-remote-e130312b-4bdf-4d68-90ce-fbd78de6a53b",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Finance Intern – Unit Economics",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Excel|Financial analysis|SQL",
+      "duties": "Calculate per-user costs, model changes in scale and summarise monthly unit economics.",
+      "url": "https://www.insiderone.in/jobs/finance-intern-unit-economics-at-insiderone-ai-remote-cdbdd544-4e78-463c-b3a7-75a85d5eb497",
       "postedAt": null
     },
     {
@@ -2568,6 +2763,21 @@
     },
     {
       "company": "insiderOne AI",
+      "role": "Financial Planning Support Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Financial modelling|Excel|Variance analysis",
+      "duties": "Model quarterly expenses, reconcile bank balances and explain budget variances.",
+      "url": "https://www.insiderone.in/jobs/financial-planning-support-intern-at-insiderone-ai-remote-8116f744-0d5d-4c00-a2f1-7a211382525c",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
       "role": "Ledger Operations Intern",
       "location": "Remote, India",
       "area": "Internship",
@@ -2579,6 +2789,66 @@
       "tags": "General ledger|Bank reconciliation|Accounts payable",
       "duties": "Post financial transactions, reconcile bank and vendor accounts and check invoices against payables records.",
       "url": "https://www.insiderone.in/jobs/ledger-operations-intern-at-insiderone-ai-remote-ba7d167d-1730-4202-8be9-0a5a217687cd",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Python Finance Associate Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Pandas|Reconciliation|Financial modelling",
+      "duties": "Match transaction logs to gateway statements using Python and document automated checks.",
+      "url": "https://www.insiderone.in/jobs/python-finance-associate-intern-at-insiderone-ai-remote-9b533f30-6e54-4123-8a5a-ef9bfd667341",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Python Finance Specialist Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Pandas|Financial modelling|Reconciliation",
+      "duties": "Clean data for forecasts, reconcile bank movements and track subscription costs.",
+      "url": "https://www.insiderone.in/jobs/python-finance-specialist-intern-at-insiderone-ai-remote-7e0342aa-a03c-4962-a3c5-fd32e27a8a4d",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Taxation Associate Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "GST|Income tax|TDS|Excel",
+      "duties": "Classify invoices and expenses, report statutory dues and help reconcile ledgers during audits.",
+      "url": "https://www.insiderone.in/jobs/taxation-associate-intern-at-insiderone-ai-remote-e3c28031-a425-48f9-a7c4-d3c6a928b0c1",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
+      "role": "Treasury Analyst Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, 0–1 year",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Excel|Cash forecasting|Bank reconciliation",
+      "duties": "Analyse expenses, forecast cash runway and reconcile bank statements to accounting records.",
+      "url": "https://www.insiderone.in/jobs/treasury-analyst-intern-at-insiderone-ai-remote-f843f892-4e94-427c-8fa4-9d1e66d8e096",
       "postedAt": null
     },
     {
@@ -3179,21 +3449,6 @@
       "tags": "Tally|Excel|GST|Billing",
       "duties": "Handle receipts, payments and vouchers and assist with GST filings.",
       "url": "https://www.shine.com/jobs/accounts-executive-bcom-tally-knowledge-required/pran-surgicals-private-limited/20207220",
-      "postedAt": null
-    },
-    {
-      "company": "Fin Maverick",
-      "role": "Audit and Internal Control Intern",
-      "location": "India",
-      "area": "Internship",
-      "mode": "Remote in India",
-      "exp": "Entry-level internship",
-      "lo": 25000,
-      "hi": 30000,
-      "salaryNote": "₹25,000–30,000/month",
-      "tags": "Audit sampling|Internal controls|Excel|Audit evidence",
-      "duties": "Test transactions against invoices and approvals, document process walkthroughs and update risk-control records.",
-      "url": "https://www.shine.com/jobs/audit-and-internal-control-internship-wfh/fin-maverick/20167378",
       "postedAt": null
     },
     {
