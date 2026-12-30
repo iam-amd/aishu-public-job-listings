@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:11:31.970Z",
+  "updatedAt": "2026-12-30T03:01:02.717Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -59,21 +59,6 @@
       "tags": "Tally|Basic Excel|English",
       "duties": "Work covers tally, basic excel, english.",
       "url": "https://apna.co/job/chennai/accounts-audit-assistant-349130835",
-      "postedAt": null
-    },
-    {
-      "company": "Associated Trading Company TN",
-      "role": "Accounts Executive",
-      "location": "Porur, Chennai",
-      "area": "Accounting",
-      "mode": "On-site",
-      "exp": "Any experience",
-      "lo": 14000,
-      "hi": 20000,
-      "salaryNote": "₹14,000–20,000 per month",
-      "tags": "GST invoicing|Cash book|Tally|Stock register",
-      "duties": "Maintain sales billing, purchase entries and cash book; support stock records, packing and dispatch.",
-      "url": "https://apna.co/job/chennai/accounts-executive-208604703",
       "postedAt": null
     },
     {
@@ -467,6 +452,21 @@
       "postedAt": "2026-12-09"
     },
     {
+      "company": "FlyBerth (confidential client)",
+      "role": "Finance Trainee – Internship",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Fresh graduates, up to 2 years",
+      "lo": 15000,
+      "hi": 25000,
+      "salaryNote": "₹15,000–25,000/month",
+      "tags": "Bookkeeping|Excel|Financial reporting",
+      "duties": "Support bookkeeping, draft financial reports and analyse data under supervision.",
+      "url": "https://flyberth.com/jobs/finance-trainee-chennai",
+      "postedAt": null
+    },
+    {
       "company": "Digenie",
       "role": "Account Assistant",
       "location": "Egmore, Chennai",
@@ -513,6 +513,21 @@
     },
     {
       "company": "GetApprenti (confidential client)",
+      "role": "Finance Analyst Trainee – Part-time",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Hybrid",
+      "exp": "Fresh graduates, up to 2 years",
+      "lo": 15000,
+      "hi": 25000,
+      "salaryNote": "₹15,000–25,000/month",
+      "tags": "Financial analysis|Forecasting|Presentations",
+      "duties": "Analyse statements, prepare reports and presentations and assist with budgets and forecasts.",
+      "url": "https://getapprenti.com/jobs/finance-analyst-trainee-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "GetApprenti (confidential client)",
       "role": "Finance Intern",
       "location": "Chennai",
       "area": "Internship",
@@ -528,6 +543,21 @@
     },
     {
       "company": "GetApprenti (confidential client)",
+      "role": "Finance Operations Associate",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Hybrid",
+      "exp": "Fresh graduates, up to 2 years",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000/month",
+      "tags": "Transaction processing|Financial reporting|Audit support",
+      "duties": "Process transactions, maintain records and support financial reports, compliance and audits.",
+      "url": "https://getapprenti.com/jobs/finance-operations-associate-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "GetApprenti (confidential client)",
       "role": "Finance Operations Intern",
       "location": "Remote, Chennai, India",
       "area": "Internship",
@@ -539,6 +569,21 @@
       "tags": "Excel|Financial analysis|Data entry",
       "duties": "Enter financial data, prepare reports and assist with statement analysis.",
       "url": "https://getapprenti.com/jobs/finance-operations-intern-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "GetApprenti (confidential client)",
+      "role": "Finance Trainee – Contract",
+      "location": "Chennai, remote",
+      "area": "Finance operations",
+      "mode": "Remote in India",
+      "exp": "0–1 year",
+      "lo": 20000,
+      "hi": 30000,
+      "salaryNote": "₹20,000–30,000/month",
+      "tags": "Budgeting|Financial analysis|Reporting",
+      "duties": "Assist with financial reporting, budgeting and analysis for a banking operations team.",
+      "url": "https://getapprenti.com/jobs/finance-trainee-chennai",
       "postedAt": null
     },
     {
@@ -615,6 +660,21 @@
       "duties": "Maintain purchase and sales invoices and coordinate records and dispatch follow-up.",
       "url": "https://getfirsthire.com/jobs/account-executive-redstag-logistics-chennai-440f34c501309adaf0b3e35d4feebc942089109f551c6a13cdbd8e895d6c6697",
       "postedAt": "2026-12-18"
+    },
+    {
+      "company": "Renew+",
+      "role": "Account Executive",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–4 years, B.Com or equivalent",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "₹2.4–3 lakh/year",
+      "tags": "Tally|Excel|GST|TDS|Bank reconciliation",
+      "duties": "Post vouchers and invoices, reconcile bank and petty cash accounts and support GST, TDS and audit documentation.",
+      "url": "https://getfirsthire.com/jobs/account-executive-renew-chennai-5ed9bcfca2ba5dc849f5c5099d4fa41499a12720e7d36c2424be6fd4beb7ce7c",
+      "postedAt": "2026-12-29"
     },
     {
       "company": "Accto",
@@ -915,6 +975,21 @@
       "duties": "Maintain payables and receivables, prepare invoices, reconcile bank transactions and support month-end close.",
       "url": "https://getfirsthire.com/jobs/finance-executive-crew-kraftorz-chennai-9d5b61a3c6bdae1d21bc75be42fb2b677a6a57abf3134fbba67136b9065c3a51",
       "postedAt": "2026-12-18"
+    },
+    {
+      "company": "Dexterz Technology",
+      "role": "Financial Analyst Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Open to freshers",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Up to ₹10,000, performance based. Period unspecified.",
+      "tags": "Financial analysis|Financial modelling|Budgeting",
+      "duties": "Analyse financial statements, assist with financial models and work on budgeting and business performance projects.",
+      "url": "https://getfirsthire.com/jobs/financial-analyst-dexterz-technology-55b99c6a88071ecaa43d2faeeb86f617b51ac7368dde60966cc8bb2c0893a0a0",
+      "postedAt": "2026-12-29"
     },
     {
       "company": "Xander Continental LLP",
@@ -1517,6 +1592,21 @@
       "postedAt": null
     },
     {
+      "company": "Omega Healthcare",
+      "role": "Voice Process Executive – Accounts Receivable",
+      "location": "Perungudi, Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Fresher, graduate",
+      "lo": 17000,
+      "hi": 18000,
+      "salaryNote": "Employer lists ₹17,000–18,000/month and quotes ₹23,000 CTC with ₹18,000 take-home for graduates.",
+      "tags": "English communication|Claims follow-up|MS Office",
+      "duties": "Contact US insurers about unpaid claims and document receivables follow-up on a night shift.",
+      "url": "https://in.indeed.com/viewjob?jk=5789de884a120719",
+      "postedAt": null
+    },
+    {
       "company": "Thiru Associates",
       "role": "Accountant",
       "location": "Guindy / Adambakkam, Chennai",
@@ -1967,6 +2057,36 @@
       "postedAt": null
     },
     {
+      "company": "Master Your Finance",
+      "role": "Finance Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Recent commerce graduates, six months full-time",
+      "lo": 5000,
+      "hi": 7500,
+      "salaryNote": "₹5,000–7,500/month fixed plus up to ₹2,500/month performance bonus paid quarterly.",
+      "tags": "Bookkeeping|Excel|Bank reconciliation|Month-end close",
+      "duties": "Code transactions, reconcile bank and card accounts and prepare accrual and prepayment schedules.",
+      "url": "https://jobsii.com/job/master-your-finance-finance-internship-december-2026/",
+      "postedAt": "2026-12-29"
+    },
+    {
+      "company": "KeralaCarts (confidential client)",
+      "role": "Tax Analyst Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Recent graduates, 0–1 year",
+      "lo": 15000,
+      "hi": 20000,
+      "salaryNote": "₹15,000–20,000/month",
+      "tags": "Tax research|Return preparation|Documentation",
+      "duties": "Assist the tax department with returns, research and compliance documentation.",
+      "url": "https://keralacarts.com/jobs/tax-analyst-intern-chennai",
+      "postedAt": null
+    },
+    {
       "company": "Maersk",
       "role": "A2 Accounting Associate",
       "location": "Chennai, Tamil Nadu",
@@ -2039,6 +2159,21 @@
       "tags": "Financial statements|Excel|Financial analysis",
       "duties": "Assist with statements, data analysis and finance process documentation.",
       "url": "https://metrohires.com/jobs/finance-intern-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "MetroHires (confidential client)",
+      "role": "Junior Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Fresher to 2 years",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000/month",
+      "tags": "Excel|Financial statements|Audit support",
+      "duties": "Maintain financial records, help prepare financial statements and support audit documentation.",
+      "url": "https://metrohires.com/jobs/junior-accountant-chennai",
       "postedAt": null
     },
     {
