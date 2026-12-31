@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:01:02.717Z",
+  "updatedAt": "2026-12-31T03:06:18.875Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -467,6 +467,21 @@
       "postedAt": null
     },
     {
+      "company": "FlyBerth (confidential client)",
+      "role": "Financial Analyst Trainee – Internship",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": 15000,
+      "hi": 25000,
+      "salaryNote": "₹15,000–25,000 per month",
+      "tags": "Financial analysis|Budgeting|Reporting",
+      "duties": "Collect finance data, prepare reports and review budget and performance measures.",
+      "url": "https://flyberth.com/jobs/financial-analyst-trainee-chennai",
+      "postedAt": null
+    },
+    {
       "company": "Digenie",
       "role": "Account Assistant",
       "location": "Egmore, Chennai",
@@ -705,6 +720,21 @@
       "duties": "Maintain books, reconcile bank balances, prepare statements and support audit and tax documentation.",
       "url": "https://getfirsthire.com/jobs/accountant-fcs-filings-chennai-eadcee32942d25f1914b2850f818da7f737be6726af6f1d943ef99d7db606063",
       "postedAt": "2026-12-25"
+    },
+    {
+      "company": "SACCON LINES INDIA P LTD",
+      "role": "Accountant",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers accepted; logistics accounting experience advantageous",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Excel|Bank reconciliation|Vendor ledgers|Invoicing",
+      "duties": "Record transactions, issue invoices, reconcile banks and vendors and help prepare financial reports.",
+      "url": "https://getfirsthire.com/jobs/accountant-saccon-lines-india-p-chennai-4c0cd8aafdcc6b8e6431078fb83c16fbdedd8d4839473f57a2ec07c5235a6a28",
+      "postedAt": "2026-12-30"
     },
     {
       "company": "Techno Dot Academy of Finance",
@@ -2073,6 +2103,66 @@
     },
     {
       "company": "KeralaCarts (confidential client)",
+      "role": "Accounts Executive",
+      "location": "Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "Freshers accepted, up to 2 years",
+      "lo": 35000,
+      "hi": 55000,
+      "salaryNote": "₹35,000–55,000 per month",
+      "tags": "Excel|Payables|Receivables|Audit support",
+      "duties": "Maintain books, handle payables and receivables and assist with audit and tax work.",
+      "url": "https://keralacarts.com/jobs/accounts-executive-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "KeralaCarts (confidential client)",
+      "role": "Credit Analyst Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "0–1 year",
+      "lo": 15000,
+      "hi": 25000,
+      "salaryNote": "₹15,000–25,000 per month",
+      "tags": "Credit analysis|Financial statements|Report writing",
+      "duties": "Review financial information and help prepare credit assessment reports.",
+      "url": "https://keralacarts.com/jobs/credit-analyst-intern-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "KeralaCarts (confidential client)",
+      "role": "Junior Accountant Intern",
+      "location": "Chennai, remote",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "0–1 year",
+      "lo": 15000,
+      "hi": 25000,
+      "salaryNote": "₹15,000–25,000 per month",
+      "tags": "Payables|Receivables|Bank reconciliation",
+      "duties": "Support transaction records, prepare monthly statements and assist with bank reconciliation.",
+      "url": "https://keralacarts.com/jobs/junior-accountant-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "KeralaCarts (confidential client)",
+      "role": "Junior Financial Analyst Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "Hybrid",
+      "exp": "0–1 year",
+      "lo": 15000,
+      "hi": 25000,
+      "salaryNote": "₹15,000–25,000 per month",
+      "tags": "Excel|Financial analysis|Reporting",
+      "duties": "Gather financial data, prepare reports and support financial analysis for a fintech team.",
+      "url": "https://keralacarts.com/jobs/junior-financial-analyst-chennai",
+      "postedAt": null
+    },
+    {
+      "company": "KeralaCarts (confidential client)",
       "role": "Tax Analyst Intern",
       "location": "Chennai",
       "area": "Internship",
@@ -2702,6 +2792,21 @@
       "postedAt": null
     },
     {
+      "company": "Accenture",
+      "role": "Banking Operations New Associate",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "Unspecified",
+      "exp": "0–1 year, B.Com",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Excel|Financial statements|Debits and credits|Core banking",
+      "duties": "Read financial statements and support structured commercial banking processes, including financial spreading.",
+      "url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01680341_en",
+      "postedAt": null
+    },
+    {
       "company": "Kingsman Ventures Private Limited",
       "role": "Accountant",
       "location": "T. Nagar, Chennai",
@@ -2957,6 +3062,21 @@
       "postedAt": null
     },
     {
+      "company": "HyperQuark Intelligence Labs",
+      "role": "Finance and Accounts Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, six months full-time",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Excel|Tally|Accounting records|Written communication",
+      "duties": "Track accounts requests from receipt to completion, maintain supporting records and report outstanding items.",
+      "url": "https://www.insiderone.in/jobs/finance-and-accounts-intern-at-hyperquark-intelligence-labs-remote-2bee0c31-17f5-42a3-8466-55609f318f58",
+      "postedAt": null
+    },
+    {
       "company": "insiderOne AI",
       "role": "Finance Automation Intern",
       "location": "Remote, India",
@@ -3047,6 +3167,21 @@
       "postedAt": null
     },
     {
+      "company": "HyperQuark Intelligence Labs",
+      "role": "Finance Question Writer Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, six months full-time",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Accounting|Financial analysis|Written English",
+      "duties": "Write and review finance questions with worked solutions and track their topics and difficulty.",
+      "url": "https://www.insiderone.in/jobs/finance-question-writer-intern-at-hyperquark-intelligence-labs-remote-eb1c8955-c985-4aa6-89f5-95a6324e33ef",
+      "postedAt": null
+    },
+    {
       "company": "insiderOne AI",
       "role": "Financial Analyst Intern – Chennai",
       "location": "Remote for residents in or near Chennai",
@@ -3092,6 +3227,21 @@
       "postedAt": null
     },
     {
+      "company": "Priberry",
+      "role": "Financial Analyst Intern – India-wide remote",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Commerce students or graduates, six months full-time",
+      "lo": 25000,
+      "hi": 35000,
+      "salaryNote": "₹25,000–35,000 per month",
+      "tags": "Excel|Project costing|Margin analysis|Budget variance",
+      "duties": "Check expert payouts against hours, model project margins and track monthly spending versus plan.",
+      "url": "https://www.insiderone.in/jobs/financial-analyst-intern-at-priberry-remote-3a8df2b5-79a8-453f-9a16-2629927a3eee",
+      "postedAt": null
+    },
+    {
       "company": "insiderOne AI",
       "role": "Financial Modelling Intern",
       "location": "Remote, India",
@@ -3123,6 +3273,21 @@
     },
     {
       "company": "insiderOne AI",
+      "role": "Fiscal Compliance Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, six months full-time",
+      "lo": 30000,
+      "hi": 45000,
+      "salaryNote": "₹30,000–45,000 per month",
+      "tags": "Tax accounting|Excel|Tax reconciliation|Audit documentation",
+      "duties": "Prepare tax schedules, reconcile tax balances to payments and organise evidence for regulatory returns and audits.",
+      "url": "https://www.insiderone.in/jobs/fiscal-compliance-intern-at-insiderone-ai-remote-c3d1eab5-1231-4e2c-b2e6-56a78c0cd15c",
+      "postedAt": null
+    },
+    {
+      "company": "insiderOne AI",
       "role": "Ledger Operations Intern",
       "location": "Remote, India",
       "area": "Internship",
@@ -3149,6 +3314,36 @@
       "tags": "Excel|Data verification|Exception logging",
       "duties": "Verify loyalty point balances, flag duplicates and maintain a daily correction log.",
       "url": "https://www.insiderone.in/jobs/points-audit-intern-at-tish-labs-remote-10a35f4e-5106-4634-a2fb-677c9fc9c050",
+      "postedAt": null
+    },
+    {
+      "company": "TISH Labs",
+      "role": "Points Economy Research Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, six months full-time",
+      "lo": 40000,
+      "hi": 60000,
+      "salaryNote": "₹40,000–60,000 per month",
+      "tags": "Economics|Financial modelling|Research writing",
+      "duties": "Summarise research on loyalty points, reproduce results and document experiments.",
+      "url": "https://www.insiderone.in/jobs/points-economy-research-intern-at-tish-labs-remote-283f87a2-2fbd-4207-8dde-a19a75867296",
+      "postedAt": null
+    },
+    {
+      "company": "TISH Labs",
+      "role": "Points Finance Analyst Intern",
+      "location": "Remote, India",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Entry level, six months full-time",
+      "lo": 35000,
+      "hi": 50000,
+      "salaryNote": "₹35,000–50,000 per month",
+      "tags": "Excel|Financial modelling|Accounting|Charts",
+      "duties": "Clean financial data and use models and charts to explain weekly changes.",
+      "url": "https://www.insiderone.in/jobs/points-finance-analyst-intern-at-tish-labs-remote-79c2d65b-dab0-4dc5-b385-89b354f9a4fa",
       "postedAt": null
     },
     {
@@ -3359,6 +3554,21 @@
       "tags": "Bookkeeping|Office administration|Customer communication",
       "duties": "Balance basic accounting with front-office queries and administrative recordkeeping.",
       "url": "https://www.jobaaj.com/job/gad-a-get-computers-accounts-admin-front-office-executive-chennai-0-to-1-years-1902052",
+      "postedAt": null
+    },
+    {
+      "company": "Narayanan R & CO",
+      "role": "Accountant",
+      "location": "Velachery, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Tally ERP|Excel|Bank reconciliation|Month-end close",
+      "duties": "Check ledgers, reconcile bank accounts, prepare MIS and assist with monthly and year-end closing and tax work.",
+      "url": "https://www.jobaaj.com/job/narayanan-r-co-accountant-chennai-velachery-0-to-2-years-2215426",
       "postedAt": null
     },
     {
