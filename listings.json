@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:02:43.833Z",
+  "updatedAt": "2027-01-02T03:05:01.644Z",
   "jobs": [
     {
       "company": "M.Sunndararajan-Auditor",
@@ -722,6 +722,21 @@
       "postedAt": "2026-12-25"
     },
     {
+      "company": "GM Man Power Agency (client undisclosed)",
+      "role": "Accountant / Billing Executive",
+      "location": "Chennai and surrounding areas",
+      "area": "Accounting",
+      "mode": "Unspecified",
+      "exp": "Freshers accepted in multi-role recruitment",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Accounting|Billing",
+      "duties": "Accountant and billing executive are among the roles in a multi-position recruitment notice for direct client payroll.",
+      "url": "https://getfirsthire.com/jobs/accountant-gm-man-power-agency-chennai-6338443000cb14610062f95725864fda5a7ed61e823b456e229a0a7fc7e68a80",
+      "postedAt": "2027-01-01"
+    },
+    {
       "company": "SACCON LINES INDIA P LTD",
       "role": "Accountant",
       "location": "Chennai",
@@ -962,6 +977,21 @@
       "postedAt": "2026-12-28"
     },
     {
+      "company": "The Muthoot Group",
+      "role": "Collection Executive / Officer",
+      "location": "Chennai",
+      "area": "Finance operations",
+      "mode": "On-site",
+      "exp": "Freshers accepted; previous collections experience beneficial",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Receivables|Cash application|MIS|Collections",
+      "duties": "Follow up on overdue payments, record collection activity, help apply receipts and escalate disputed accounts. Local field visits may be required.",
+      "url": "https://getfirsthire.com/jobs/collection-executive-officer-the-muthoot-group-chennai-d80f7c3e763c29177c41f762c534e0ce68cba097bbf70c2275d917be8dc71d75",
+      "postedAt": "2027-01-01"
+    },
+    {
       "company": "Synmac Consultants Tamil Nadu",
       "role": "Compliance & Accounts Executive",
       "location": "Chennai",
@@ -1112,6 +1142,21 @@
       "postedAt": "2026-12-24"
     },
     {
+      "company": "Auditics Private Limited",
+      "role": "Junior Field Auditor – Madhavaram",
+      "location": "Madhavaram, Chennai",
+      "area": "Audit",
+      "mode": "On-site",
+      "exp": "Freshers to 2 years",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Stock audit|Inventory reconciliation|Excel|Working papers",
+      "duties": "Count stock at client sites, reconcile physical quantities against records and document shortages and damaged goods. Frequent travel across India is required.",
+      "url": "https://getfirsthire.com/jobs/jr-field-audit-madhavaram-auditics-chennai-b29b246d8f2a34468d5ffb4a025b28b6b3a4995988d62604836bc19393139428",
+      "postedAt": "2027-01-01"
+    },
+    {
       "company": "GVS Finserv Consultant Pvt Ltd",
       "role": "Junior Account Executive",
       "location": "Chennai",
@@ -1200,6 +1245,21 @@
       "duties": "Assist with monthly and quarterly closing reports and analysis.",
       "url": "https://getfirsthire.com/jobs/junior-accountant-yaminee-electrical-projects-chennai-43d4e316ab60500a09860b64c230da9cff8a27d1ea38e2174da6d28a58c6546b",
       "postedAt": "2026-12-15"
+    },
+    {
+      "company": "Auditics Private Limited",
+      "role": "Junior Audit Executive – Periyapalayam",
+      "location": "Periyapalayam, Vadamadurai, Tiruvallur",
+      "area": "Audit",
+      "mode": "On-site",
+      "exp": "0–5 years; freshers accepted",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "Not disclosed",
+      "tags": "Internal audit|Stock verification|Reconciliation|Audit reports",
+      "duties": "Conduct stock and internal audits, test controls and follow up on corrective action with warehouse teams.",
+      "url": "https://getfirsthire.com/jobs/junior-audit-executive-auditics-chennai-70dd9790371e6e3741534e9def944b62a7ab27ed3e65eaaf65a6c70e6f9b5152",
+      "postedAt": "2027-01-01"
     },
     {
       "company": "Synmac Consultants Tamil Nadu",
@@ -2253,21 +2313,6 @@
     },
     {
       "company": "MetroHires (confidential client)",
-      "role": "Account Executive Trainee",
-      "location": "Chennai",
-      "area": "Accounting",
-      "mode": "On-site",
-      "exp": "Fresh graduates, up to 2 years",
-      "lo": 25000,
-      "hi": 40000,
-      "salaryNote": "₹25,000–40,000 per month",
-      "tags": "Invoicing|Payments|Audit support|Financial statements",
-      "duties": "Process invoices and payments, assist with financial records and support audits and statement preparation.",
-      "url": "https://metrohires.com/jobs/account-executive-trainee-chennai",
-      "postedAt": null
-    },
-    {
-      "company": "MetroHires (confidential client)",
       "role": "Accounting Trainee (contract)",
       "location": "Chennai",
       "area": "Accounting",
@@ -2402,6 +2447,36 @@
       "postedAt": null
     },
     {
+      "company": "First American India (advertised on MyInternships.in)",
+      "role": "Bookkeeping Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Final-year students or recent graduates, three months",
+      "lo": 14500,
+      "hi": 14500,
+      "salaryNote": "₹14,500/month",
+      "tags": "Bookkeeping|Bank reconciliation|Tally or QuickBooks|Expense classification",
+      "duties": "Maintain transaction records, classify expenses and reconcile weekly book balances.",
+      "url": "https://myinternships.in/internships/6a983dcfd27933b82e72c202",
+      "postedAt": null
+    },
+    {
+      "company": "PayU India (advertised on MyInternships.in)",
+      "role": "Finance Analytics Intern",
+      "location": "Chennai",
+      "area": "Internship",
+      "mode": "On-site",
+      "exp": "Final-year students or recent graduates, six months",
+      "lo": 20500,
+      "hi": 20500,
+      "salaryNote": "₹20,500/month",
+      "tags": "Excel|SQL|Financial metrics|Data cleaning",
+      "duties": "Analyse transactions and profit-and-loss data, prepare financial metrics and support dashboards.",
+      "url": "https://myinternships.in/internships/6a983df5d27933b82e72cf07",
+      "postedAt": null
+    },
+    {
       "company": "Branch International (advertised on MyInternships.in)",
       "role": "Junior Accountant (Fresher) – Internship",
       "location": "Chennai",
@@ -2444,6 +2519,21 @@
       "tags": "Invoice processing|PO matching|Vendor reconciliation|Excel",
       "duties": "Match vendor invoices to purchase orders, prepare payment runs and track vendor balances.",
       "url": "https://myinternships.in/internships/stucred-accounts-payable-intern-chennai-0c61ef",
+      "postedAt": null
+    },
+    {
+      "company": "StuCred (advertised on MyInternships.in)",
+      "role": "Finance Executive – Internship",
+      "location": "Chennai, work from home",
+      "area": "Internship",
+      "mode": "Remote in India",
+      "exp": "Final-year students or recent graduates, six months",
+      "lo": 15000,
+      "hi": 15000,
+      "salaryNote": "₹15,000/month",
+      "tags": "Excel|Payments|Receivables|MIS",
+      "duties": "Support payment processing, receivables follow-up and working-capital trackers.",
+      "url": "https://myinternships.in/internships/stucred-finance-executive-fresher-chennai-039e6a",
       "postedAt": null
     },
     {
@@ -3767,6 +3857,21 @@
       "postedAt": null
     },
     {
+      "company": "Venkatesan Gurumoortthy",
+      "role": "Junior Accountant",
+      "location": "MGR Nagar, Chennai",
+      "area": "Accounting",
+      "mode": "On-site",
+      "exp": "0–1 year",
+      "lo": null,
+      "hi": null,
+      "salaryNote": "JobBeeper lists ₹2.04–2.40 lakh/year; Jobaaj labels the range estimated.",
+      "tags": "Zoho Books|GST|Invoicing|Receivables",
+      "duties": "Maintain books in Zoho, issue invoices, follow up on payments and prepare monthly revenue and receivables reports.",
+      "url": "https://www.jobaaj.com/job/venkatesan-gurumoortthy-junior-accountant-chennai-mgr-nagar-0-to-1-years-2300170",
+      "postedAt": null
+    },
+    {
       "company": "Entero Healthcare Solutions",
       "role": "Accountant",
       "location": "Valasaravakkam, Chennai",
@@ -4125,21 +4230,6 @@
       "duties": "Maintain client books, prepare GST and TDS returns and support financial statement preparation.",
       "url": "https://www.placementindia.com/job-detail/tax-accountant-in-krk-co-llp-at-chennai-central-railway-station-chennai-1322602.htm",
       "postedAt": null
-    },
-    {
-      "company": "Randstad India (client undisclosed)",
-      "role": "Junior Accounts Payable Associate (contract)",
-      "location": "Remote, India",
-      "area": "Accounting",
-      "mode": "Remote in India",
-      "exp": "0–2 years, fresher pay specified",
-      "lo": null,
-      "hi": null,
-      "salaryNote": "₹3 lakh annually for freshers. Experienced applicants up to one year ₹3.5–4 lakh annually.",
-      "tags": "Accounts payable|ERP|Excel pivots|Month-end close",
-      "duties": "Process vendor invoices, reconcile payables and support close and audit documentation.",
-      "url": "https://www.randstad.in/jobs/account-executive_chennai_a7e125b8-7803-4606-be3e-19d3cf6d85a1/",
-      "postedAt": "2026-11-03"
     },
     {
       "company": "Muralidharan & Co",
